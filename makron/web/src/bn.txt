@@ -1374,3 +1374,6 @@ Signed in as|সাইন ইন করা হয়েছে:
 To see this status from the company's side, open its profile. Use the role switch to return to the admin.|কোম্পানির দিক থেকে এই অবস্থা দেখতে এর প্রোফাইল খুলুন। অ্যাডমিনে ফিরতে রোল পরিবর্তন ব্যবহার করুন।
 Open company profile (demo sign-in)|কোম্পানির প্রোফাইল খুলুন (ডেমো সাইন-ইন)
 Demo messages are kept in this browser only. Nothing is sent to the other company.|ডেমো বার্তা শুধু এই ব্রাউজারে থাকে। অন্য কোম্পানির কাছে কিছু পাঠানো হয় না।
+Photo|ছবি
+Photo supplied by the project owner; source not verified.|ছবিটি প্রকল্পের মালিক দিয়েছেন; উৎস যাচাই করা হয়নি।
+Shows the same type of machine, not necessarily this exact model.|একই ধরনের মেশিন দেখানো হয়েছে, হুবহু এই মডেল নাও হতে পারে।

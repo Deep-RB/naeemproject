@@ -166,3 +166,4 @@ label.inline{flex-direction:row;align-items:center;gap:8px}label.inline select{w
 @media(forced-colors:active){.seg,.col,.chart-legend i{forced-color-adjust:none;border:1px solid CanvasText}}
 td:first-child>a{white-space:nowrap}.cols{margin-top:6px}
 .dialog-actions .row.nowrap{flex-wrap:wrap}
+.photo-credit{display:block;padding:8px 12px 10px;font-size:.75rem;color:var(--muted);line-height:1.4}.photo-credit a{color:inherit}

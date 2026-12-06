@@ -24,7 +24,7 @@ function writeI18n() {
   if (old !== out) writeFileSync(file, out);
 }
 
-const common = { bundle: true, jsx: "automatic", charset: "utf8", define: { "process.env.NODE_ENV": '"production"' }, logLevel: "warning" };
+const common = { bundle: true, jsx: "automatic", charset: "utf8", loader: { ".csv": "text" }, define: { "process.env.NODE_ENV": '"production"' }, logLevel: "warning" };
 
 async function buildDist() {
   rmSync(dist, { recursive: true, force: true });

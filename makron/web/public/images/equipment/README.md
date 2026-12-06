@@ -1,19 +1,11 @@
 # Machine photographs
 
-Put one real photograph per machine here, using these file names (.jpg, .jpeg or .png):
+One photograph per machine type, named after the machine in lower case with hyphens (for example `cnc-turning-lathe.jpg`). Listings point to these files through `IMAGES` in `web/src/demo/extra.ts`, and providers can pick them in Add Equipment.
 
-| Featured machine | File name |
-|---|---|
-| Computerized Circular Knitting Machine | computerized-circular-knitting-machine.jpg |
-| Tray Dryer | tray-dryer.jpg |
-| 12-Head Embroidery Machine | 12-head-embroidery-machine.jpg |
-| Hydraulic Metal Shearing Machine | hydraulic-metal-shearing-machine.jpg |
-| Automatic Fabric Cutting Table | automatic-fabric-cutting-table.jpg |
-| Single Needle Lockstitch Set (10 units) | single-needle-lockstitch-set-10-units.jpg |
+Every file is recorded in `credits.csv`: source page, photographer, licence, and whether it shows the exact model or a similar machine. The machine page shows the credit under the photo, read from that file.
 
-Other machines follow the same rule: the machine name in lower case, with hyphens.
+- Commons photos are under the licences listed there (mostly CC BY-SA). Keep the credit with the photo if you reuse it.
+- Files marked NOT VERIFIED were supplied by the project owner without a source. Replace them, or record their source and licence, before any public use.
+- Photos show the same type of machine, not necessarily the exact model in the listing.
 
-Then run `python3 -m server.photos` (optional, compresses the pictures; needs Pillow) and restart with `python3 run.py`.
-The one-file MAKRON.html must be rebuilt to include new pictures.
-
-Use only photographs you may reuse, and record each one in credits.csv.
+To add or replace a photo: put a JPG or PNG here (about 640 px wide is enough), add a row to `credits.csv`, then run `npm run build`. The one-file `MAKRON.html` embeds the pictures, so it must be rebuilt.

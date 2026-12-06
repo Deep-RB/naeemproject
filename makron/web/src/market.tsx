@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { t, num, money, date, today, api, asset, useApp, useLoad, Load, Link, go, Empty, Badge, Form, Fields, useRun, toPaisa, Table, fileUrl, Rating, Stars, Verified, Any } from "./lib";
 import { MachineReviews, VerifyNotice } from "./trust";
+import CREDITS from "../public/images/equipment/credits.csv";
 
 const ART: Any = { "Garments & Textile": "M12 40c10-20 30 20 40 0M12 28c10-20 30 20 40 0M12 52c10-20 30 20 40 0", "Steel & Re-rolling (Rod)": "M10 22h44M10 42h44M22 22a10 10 0 100 20M42 22a10 10 0 100 20",
   Cement: "M16 52h32l-4-26H20zM24 26l4-12h8l4 12", Pharmaceuticals: "M20 44l24-24a8.5 8.5 0 0112 12L32 56a8.5 8.5 0 01-12-12zM30 34l12 12", "Food & Agro-processing": "M32 56V20M32 32c-14 0-16-12-16-16 12 0 16 8 16 16zm0 12c14 0 16-12 16-16-12 0-16 8-16 16z",
@@ -12,6 +13,20 @@ export const Photo = ({ m, id }: Any) => {
   // Fall back to the illustration when there is no photo or it cannot be loaded
   return url && broken !== url ? <img className="photo" src={url} alt={m.name} loading="lazy" decoding="async" onError={() => setBroken(url)} /> : <div className="photo art"><Art industry={m.industry} /><small>{t("Illustration, no photo yet")}</small></div>;
 };
+
+/* Credit for the bundled machine photographs, read from images/equipment/credits.csv. */
+const csvRows = (s: string) => { const rows: string[][] = []; let row: string[] = [], cell = "", q = false;
+  for (let i = 0; i < s.length; i++) { const c = s[i];
+    if (q) { if (c === '"' && s[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') q = false; else cell += c; }
+    else if (c === '"') q = true; else if (c === ",") { row.push(cell); cell = ""; } else if (c === "\n" || c === "\r") { if (c === "\r" && s[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; } else cell += c; }
+  if (cell || row.length) { row.push(cell); rows.push(row); } return rows; };
+const credits: Record<string, string[]> = Object.fromEntries(csvRows(CREDITS).slice(1).filter(r => r[0]).map(r => [r[0], r]));
+export function PhotoCredit({ image }: Any) {
+  const c = credits[String(image || "").split("/").pop() as string]; if (!c) return null;
+  const [, page, author, licence] = c;
+  if (!/^https:\/\//.test(page)) return <small className="photo-credit">{t("Photo supplied by the project owner; source not verified.")}</small>;
+  return <small className="photo-credit">{t("Photo")}: {author} · {licence} · <a href={page} target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>. {t("Shows the same type of machine, not necessarily this exact model.")}</small>;
+}
 
 export function rate(m: Any) {
   if (!m.fixed_on && m.partner_on) return <>{t("Partnership only")} · {num(m.share_pct)}%</>;
@@ -96,7 +111,7 @@ export function Machine({ id }: Any) {
       {m.owner && me.role === "provider" && <Link to={"/owner/add-equipment?edit=" + m.id} className="btn">{t("Edit listing")}</Link>}</div>
     {m.owner && me.role === "provider" && (m.verification !== "Verified" ? <VerifyNotice /> : !m.active && <p className="banner">{t("This listing is hidden. Publish it under My Machines.")}</p>)}
     <div className="split rev machine-page"><div className="stack">
-      <div className="card photo-card"><Photo m={m} id={pic} />{m.photos.length > 1 && <div className="thumbs">{m.photos.map((p: number) => <button key={p} onClick={() => setPic(p)}><img src={fileUrl(p)} alt="" /></button>)}</div>}</div>
+      <div className="card photo-card"><Photo m={m} id={pic} />{!(pic || m.photos?.[0]) && m.image && <PhotoCredit image={m.image} />}{m.photos.length > 1 && <div className="thumbs">{m.photos.map((p: number) => <button key={p} onClick={() => setPic(p)}><img src={fileUrl(p)} alt="" /></button>)}</div>}</div>
       <div className="card pad"><h2>{t("Machine Specifications")}</h2><p>{m.description}</p>{m.specs && !String(m.description).includes(m.specs) && <p className="muted">{m.specs}</p>}<dl>{[["Manufacturer", m.brand], ["Model", m.model], ["Manufacturing Year", m.year], ["Machine Function", m.function], ["Production Capacity", m.capacity_text || num(m.capacity) + " " + m.capacity_unit], ["Location", m.place], ["Condition", t(m.condition)], ["Last Service", date(m.last_service)],
         ["Power Consumption", m.power], ["Operator Availability", m.operator], ["Safety Certification", m.safety], ["Inspection Information", m.inspection], ["Operating Requirements", m.requirements], ["Rental Duration", `${num(m.min_days)}–${num(m.max_days)} ${t("days")}`]].map(([k, v]: Any) => <div key={k}><dt>{t(k)}</dt><dd>{v || "—"}</dd></div>)}</dl></div>
       <div className="card pad"><h2>{t("Maintenance History")}</h2><Table head={["Date", "Description"]} rows={m.maintenance.map((x: Any) => [date(x.date), x.description])} /></div>
