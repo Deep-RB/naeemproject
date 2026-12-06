@@ -1,5 +1,5 @@
-/* Browser port of server/bot.py (rule engine only). Both read server/bot.json. */
-import K0 from "../../../server/bot.json";
+/* Rule-based visitor assistant (no AI). Keywords live in bot.json. */
+import K0 from "./bot.json";
 type R = any;
 const K: R = K0;
 const BENGALI = /[ঀ-৿]/;

@@ -1,61 +1,20 @@
 import React, { useState } from "react";
 import { t, num, money, date, today, api, upload, useApp, useLoad, Load, Link, go, Empty, Badge, Form, Fields, useRun, toPaisa, Table, Stats, Bars, More, Doc, FileLink, fileUrl, Verified, Any } from "./lib";
-import { Grid, CONDITIONS, modeText } from "./market";
+import { CONDITIONS, Explore } from "./market";
 import { companyFields, REQUIREMENTS, CAAB_HELP } from "./public";
 import { Verification, VerifyNotice, Review } from "./trust";
+import { OwnerOverview, MyEquipment, AddEquipment, OwnerRequests, OwnerProposals, Utilization } from "./owner";
+import { SmeOverview, SavedEquipment, MyRequests, SmeProposals } from "./sme";
+import { CompanySummary, Settings, PROFILE_EXTRA } from "./settings";
+import { RoleSwitch } from "./ui";
 
-export const PROVIDER = [["", "Overview"], ["machines", "My Machines"], ["add", "Add New Machine"], ["requests", "Rental Requests"], ["active", "Active Rentals"], ["agreements", "Agreements"], ["payments", "Payments"], ["earnings", "Earnings"], ["depreciation", "Machine Depreciation"], ["maintenance", "Maintenance History"], ["analytics", "Analytics"], ["notifications", "Notifications"], ["reviews", "Reviews"], ["profile", "Profile Settings"]];
-export const RENTER = [["", "Overview"], ["browse", "Browse Machines"], ["saved", "Saved Machines"], ["requests", "Rental Requests"], ["active", "Active Rentals"], ["agreements", "Agreements"], ["payments", "Payments"], ["notifications", "Notifications"], ["reviews", "Reviews"], ["profile", "Company Profile"]];
 
-const Requests = ({ list }: Any) => <Table empty="No rental requests yet" head={["Request", "Machine", "Company", "Dates", "Charge", "Status"]} rows={list.map((r: Any) => [<Link to={"/requests/" + r.id}>#{r.id} {t("Open")}</Link>, r.machine, <Company r={r} />, <>{date(r.start)} – {date(r.end)}</>, r.rent_type === "profit" && !r.total ? t("Profit share") : money(r.total), <Badge v={r.status} />])} />;
+const Requests = ({ list }: Any) => <Table empty="No rental requests yet" head={["Request", "Machine", "Company", "Dates", "Charge", "Status"]} rows={list.map((r: Any) => [<Link to={"/requests/" + r.id}>{r.code}</Link>, r.machine, <Company r={r} />, <>{date(r.start)} – {date(r.end)}</>, r.rent_type === "profit" && !r.total ? t("Profit share") : money(r.total), <Badge v={r.status} />])} />;
 const Company = ({ r }: Any) => { const { me } = useApp(); return <>{me.role === "provider" ? r.renter : r.provider}</>; };
-
-function Listings() {
-  const q = useLoad("/api/my/machines"); const [busy, run] = useRun();
-  return <Load q={q}>{ms => <><VerifyNotice /><Table empty="You have not listed a machine yet" head={["Machine", "Listing", "Visibility", "Actions"]} rows={ms.map((m: Any) => [<Link to={"/machines/" + m.id}>{m.name}</Link>, <Badge v={m.status} />, t(m.active ? "Published" : "Hidden"),
-    <div className="row"><Link className="btn ghost sm" to={"/dash/add?edit=" + m.id}>{t("Edit")}</Link><button className="btn ghost sm" disabled={busy} onClick={async () => { await run(() => api(`/api/machines/${m.id}/toggle`, "POST", {})); q.reload(); }}>{t(m.active ? "Hide" : "Publish")}</button></div>])} />
-    {ms.map((m: Any) => <More key={m.id} title={t("Block dates") + ": " + m.name}><Blocks id={m.id} /></More>)}</>}</Load>;
-}
-function Blocks({ id }: Any) {
-  const q = useLoad("/api/machines/" + id); const [, run] = useRun();
-  return <><Form submit="Block dates" reset fields={[["start", "Start Date", "date*"], ["end", "End Date", "date*"], ["reason", "Reason", "select*", ["Maintenance", "Personal use"]]]} onSubmit={async (v: Any) => { await api(`/api/machines/${id}/block`, "POST", v); q.reload(); }} />
-    <Load q={q}>{m => <Table head={["Dates", "Reason", ""]} rows={m.calendar.filter((c: Any) => c.id).map((c: Any) => [<>{date(c.start)} – {date(c.end)}</>, t(c.reason), <button className="btn ghost sm" onClick={async () => { await run(() => api("/api/blocks/" + c.id, "DELETE")); q.reload(); }}>{t("Remove")}</button>])} />}</Load></>;
-}
-
-const SECTIONS = (meta: Any, v: Any): [string, Any[]][] => [
-  ["Machine Details", [["name", "Machine Name", "text*"], ["industry", "Industry", "select*", meta.industries], ["category", "Machine Category", "select*", meta.categories.filter((c: Any) => c.industry === v.industry).map((c: Any) => c.name)], ["brand", "Brand", "text*"], ["model", "Model", "text*"], ["year", "Manufacturing Year", "number*"],
-    ["purchase_date", "Purchase Date", "date*"], ["price", "Original Purchase Price (BDT)", "money*"], ["salvage", "Estimated Salvage Value (BDT)", "money"], ["life_years", "Expected Useful Life (Years)", "number*"], ["description", "Machine Description", "area*"], ["function", "Machine Function"], ["capacity", "Production Capacity", "number*"], ["capacity_unit", "Capacity Unit", "text*"], ["condition", "Machine Condition", "select*", CONDITIONS], ["last_service", "Last Service Date", "date"],
-    ["min_days", "Minimum Rental Duration (days)", "number*"], ["max_days", "Maximum Rental Duration (days)", "number*"], ["requirements", "Operating Requirements", "area"], ["power", "Power Consumption"], ["operator", "Operator Availability"], ["safety", "Safety Certification"], ["inspection", "Inspection Information"]]],
-  ["Rental Price", [["mode", "Usage option", "select*", [["onsite", "On-site"], ["offsite", "Off-site"], ["both", "Both"]]], ["rent_type", "Agreement type", "select*", [["fixed", "Fixed Rent"], ["profit", "Profit Share"]]],
-    ...(v.rent_type === "profit" ? [["share_pct", "Provider percentage (%)", "number*"], ["profit_method", "Profit Calculation Method", "area*"], ["payment_date", "Payment Date terms", "text*"], ["profit_advance", "Advance, if agreed (BDT)", "money"], ["reporting", "Reporting Requirements", "area*"]] : [["hourly", "Hourly rate (BDT)", "money"], ["daily", "Daily rate (BDT)", "money"], ["monthly", "Monthly rate (BDT)", "money"]])]],
-  ["Agreement Terms", [["agreement_duration", "Agreement Duration", "text*"], ["t_operator", "Operator Responsibility", "text*"], ["t_transport", "Transportation Responsibility", "text*"], ["t_maintenance", "Maintenance Responsibility", "text*"], ["t_damage", "Damage Responsibility", "text*"], ["t_return", "Machine Return Responsibility", "text*"]]]];
-const MONEY = ["price", "salvage", "hourly", "daily", "monthly", "profit_advance"];
-
-function Editor({ id }: Any) {
-  const q = useLoad(id ? "/api/machines/" + id : "/api/me");
-  return <Load q={q}>{d => <EditorForm key={id || "new"} id={id} initial={id ? { ...d, ...Object.fromEntries(MONEY.map(k => [k, d[k] ? String(d[k] / 100) : ""])) } : { industry: d.company.industry, mode: "onsite", rent_type: "fixed", min_days: 1, max_days: 30, life_years: 10, photos: [] }} company={d.company} />}</Load>;
-}
-function EditorForm({ id, initial, company }: Any) {
-  const { meta, me } = useApp(); const [v, set] = useState<Any>(initial); const [preview, setPreview] = useState(false); const [busy, run] = useRun(); const { toast } = useApp();
-  const sections = SECTIONS(meta, v);
-  const save = () => run(async () => {
-    const out = { ...v }; MONEY.forEach(k => { out[k] = toPaisa(out[k] ?? ""); });
-    const r = await api(id ? "/api/machines/" + id : "/api/machines", id ? "PUT" : "POST", out);
-    if (r.draft) toast("Saved as a hidden draft. Publish it after your company is verified"); else if (r.status === "pending") toast("Submitted. An administrator must approve it before it appears in the marketplace"); go("/dash/machines");
-  }, "Saved");
-  if (preview) return <div className="stack"><h2>{t("Review and Publish")}</h2><div className="card pad"><h3>{t("Company Details")}</h3><p>{me.company.name} · {me.company.address}, {me.company.district} <Verified status={me.company.status} /></p></div>
-    {sections.map(([title, fields]) => <div className="card pad" key={title}><h3>{t(title)}</h3><dl>{fields.map(([k, label, ty]: Any) => <div key={k}><dt>{t(label)}</dt><dd>{v[k] ? (ty.startsWith("money") ? "৳" + v[k] : k === "mode" ? modeText(v[k]) : t(String(v[k]))) : "—"}</dd></div>)}</dl></div>)}
-    <div className="card pad"><h3>{t("Availability")}</h3><p>{t("Open on all dates after publishing, except dates you block under My Machines.")}</p></div>
-    <div className="row"><button className="btn ghost" onClick={() => setPreview(false)}>{t("Edit")}</button><button className="btn" disabled={busy} onClick={save}>{t(id ? "Save changes" : me.company.status === "Verified" ? "Publish" : "Save as draft")}</button></div></div>;
-  return <form className="stack" onSubmit={e => { e.preventDefault(); setPreview(true); scrollTo(0, 0); }}><VerifyNotice />{sections.map(([title, fields]) => <div className="card pad" key={title}><h2>{t(title)}</h2><Fields fields={fields} v={v} set={set} /></div>)}
-    <div className="card pad"><h2>{t("Machine Photos")}</h2><input type="file" multiple accept=".png,.jpg,.jpeg" aria-label={t("Machine Photos")} onChange={async e => { const files = Array.from(e.target.files || []).slice(0, 6); await run(async () => { const ids = []; for (const f of files) ids.push(await upload(f, "photo")); set((x: Any) => ({ ...x, photos: ids })); }, "Photos uploaded"); }} />
-      <div className="thumbs">{(v.photos || []).map((p: number) => <img key={p} src={fileUrl(p)} alt="" />)}</div></div>
-    <button className="btn">{t("Preview")}</button></form>;
-}
 
 function Depreciation() {
   const q = useLoad("/api/assets"); const [sel, setSel] = useState(0);
-  return <Load q={q}>{list => { if (!list.length) return <Empty text="You have not listed a machine yet" to="/dash/add" cta="Add New Machine" />; const a = list.find((x: Any) => x.id === sel) || list[0];
+  return <Load q={q}>{list => { if (!list.length) return <Empty text="You have not listed a machine yet" to="/owner/add-equipment" cta="Add Equipment" />; const a = list.find((x: Any) => x.id === sel) || list[0];
     return <div className="stack"><select aria-label={t("Machine")} value={a.id} onChange={e => setSel(Number(e.target.value))}>{list.map((x: Any) => <option key={x.id} value={x.id}>{x.name}</option>)}</select>
       <p className="banner">{t("Straight-line accounting book value. It is not the market value or a guaranteed resale price.")}</p>
       <Stats items={[["Original Purchase Price", money(a.cost)], ["Annual Depreciation", money(a.annual)], ["Monthly Depreciation", money(a.monthly)], ["Accumulated Depreciation", money(a.accumulated)], ["Estimated Book Value", money(a.book_value)], ["Remaining Useful Life", `${num(Math.floor(a.remaining_months / 12))} ${t("years")} ${num(a.remaining_months % 12)} ${t("months")}`], ["Machine Age", `${num(Math.floor(a.age_months / 12))} ${t("years")} ${num(a.age_months % 12)} ${t("months")}`], ["Maintenance Expenses", money(a.maintenance_total)]]} />
@@ -70,7 +29,7 @@ function Suggest({ a }: Any) {
     <Form submit="Calculate estimate" ok="" initial={{ annual_dep: String((a.remaining_months ? a.annual : 0) / 100), annual_maint: String(a.maintenance_year / 100), rental_days: 150, power_day: "0", operator_day: "0", margin: 20 }}
       fields={[["annual_dep", "Annual depreciation (BDT)", "money*"], ["annual_maint", "Annual maintenance cost (BDT)", "money*"], ["rental_days", "Expected rented days per year", "number*"], ["power_day", "Electricity / operating cost per day (BDT)", "money*"], ["operator_day", "Operator cost per day (BDT)", "money*"], ["margin", "Desired profit margin (%)", "number*"]]}
       onSubmit={async (v: Any) => setOut(await api("/api/price-suggestion", "POST", v))} />
-    {out && <><Stats items={[["Suggested daily rate", money(out.daily)], ["Suggested hourly rate", money(out.hourly), "Daily ÷ 8"], ["Suggested monthly rate", money(out.monthly), "Daily × 26"]]} /><Link className="btn ghost" to={"/dash/add?edit=" + a.id}>{t("Edit listing price")}</Link></>}</div>;
+    {out && <><Stats items={[["Suggested daily rate", money(out.daily)], ["Suggested hourly rate", money(out.hourly), "Daily ÷ 8"], ["Suggested monthly rate", money(out.monthly), "Daily × 26"]]} /><Link className="btn ghost" to={"/owner/add-equipment?edit=" + a.id}>{t("Edit listing price")}</Link></>}</div>;
 }
 function Maintenance() {
   const q = useLoad("/api/assets");
@@ -111,28 +70,35 @@ export function Profile() {
     {!me.contact_verified && <div className="card pad"><h2>{t("Email / Phone Verification")}</h2><p className="banner">{t("DEMO: no email or SMS is sent. The code is shown on screen.")}</p><button className="btn ghost" onClick={() => run(async () => setCode((await api("/api/verify/send", "POST", {})).demo_code), "")}>{t("Get code")}</button>{code && <p><code>{code}</code></p>}
       <Form submit="Verify" fields={[["code", "Verification code", "text*"]]} onSubmit={async (x: Any) => { await api("/api/verify/confirm", "POST", x); await refreshMe(); }} /></div>}
     <Verification key={saved + c.status} />
-    <form className="card pad" onSubmit={e => { e.preventDefault(); run(async () => { await api("/api/company", "PUT", { ...v, requirements: r }); await refreshMe(); setSaved(x => x + 1); }); }}><h2>{t("Company Details")}</h2>{c.logo_id && <img className="logo-co" src={fileUrl(c.logo_id)} alt="" />}<Fields fields={companyFields(meta, v)} v={v} set={set} /><p className="muted note">{t(CAAB_HELP)}</p>
+    <form className="card pad" onSubmit={e => { e.preventDefault(); run(async () => { await api("/api/company", "PUT", { ...v, requirements: r }); await refreshMe(); setSaved(x => x + 1); }); }}><h2>{t("Company Details")}</h2>{c.logo_id && <img className="logo-co" src={fileUrl(c.logo_id)} alt="" />}<Fields fields={[...companyFields(meta, v), ...PROFILE_EXTRA]} v={v} set={set} /><p className="muted note">{t(CAAB_HELP)}</p>
       <label><span>{t("Company Logo")}</span><input type="file" accept=".png,.jpg,.jpeg" onChange={async e => { const f = e.target.files?.[0]; if (f) await run(async () => { const id = await upload(f, "logo"); set((x: Any) => ({ ...x, logo_id: id })); }, "File uploaded"); }} /></label>
       {me.role === "renter" && <><h2>{t("Product and Production Requirements")}</h2><Fields fields={REQUIREMENTS} v={r} set={setR} /></>}<button className="btn" disabled={busy}>{t("Save changes")}</button></form></div>;
 }
-function Overview() {
-  const { me } = useApp(); const q = useLoad("/api/requests"), p = useLoad("/api/payments");
-  return <Load q={q}>{r => <Load q={p}>{pay => <div className="stack"><VerifyNotice /><Stats items={[["Open requests", num(r.filter((x: Any) => ["Pending", "Under Review", "Negotiation", "Accepted", "Payment Pending"].includes(x.status)).length)], ["Active Rentals", num(r.filter((x: Any) => x.status === "Active").length)], ["Completed Rentals", num(r.filter((x: Any) => x.status === "Completed").length)], [me.role === "provider" ? "Total earnings (demo)" : "Total paid (demo)", money(pay.filter((x: Any) => x.status === "Paid").reduce((a: number, x: Any) => a + x.amount, 0))]]} />
-    <div className="row">{me.role === "provider" ? <Link className="btn" to="/dash/add">{t("Add New Machine")}</Link> : <><Link className="btn" to="/explore">{t("Browse Machines")}</Link><Link className="btn ghost" to="/match">{t("Smart Machine Matching")}</Link></>}</div>
-    <h2>{t("Recent requests")}</h2><Requests list={r.slice(0, 6)} /></div>}</Load>}</Load>;
-}
 function RequestList({ active }: Any) { const q = useLoad("/api/requests"); return <Load q={q}>{r => <Requests list={active ? r.filter((x: Any) => ["Confirmed", "Active"].includes(x.status)) : r} />}</Load>; }
-function Agreements() { const q = useLoad("/api/agreements"); return <Load q={q}>{l => <Table empty="No agreements yet" head={["Request", "Machine", "Version", "Provider", "Renter", ""]} rows={l.map((a: Any) => [<Link to={"/requests/" + a.request_id}>#{a.request_id}</Link>, a.machine, num(a.version), t(a.provider_at ? "Accepted" : "Pending"), t(a.renter_at ? "Accepted" : "Pending"), <Doc className="btn ghost sm" href={`/api/agreements/${a.request_id}/pdf`}>PDF</Doc>])} />}</Load>; }
+function Agreements() { const q = useLoad("/api/agreements"); return <Load q={q}>{l => <Table empty="No agreements yet" head={["Request", "Machine", "Version", "Provider", "Renter", ""]} rows={l.map((a: Any) => [<Link to={"/requests/" + a.request_id}>{a.code || "#" + a.request_id}</Link>, a.machine, num(a.version), t(a.provider_at ? "Accepted" : "Pending"), t(a.renter_at ? "Accepted" : "Pending"), <Doc className="btn ghost sm" href={`/api/agreements/${a.request_id}/pdf`}>PDF</Doc>])} />}</Load>; }
 function AllPayments() { const q = useLoad("/api/payments"); return <Load q={q}>{l => <Payments list={l} reload={q.reload} />}</Load>; }
-function Saved() { const q = useLoad("/api/saved"); return <Load q={q}>{l => <Grid list={l} empty="No saved machines yet" />}</Load>; }
+
+export const OWNER_NAV = [["overview", "Overview"], ["equipment", "My Equipment"], ["add-equipment", "Add Equipment"], ["requests", "Rental Requests"], ["proposals", "Partnership Proposals"], ["utilization", "Asset Utilization"], ["company-profile", "Company Profile"], ["settings", "Settings"]];
+export const OWNER_MORE = [["active", "Active Rentals"], ["agreements", "Agreements"], ["payments", "Payments"], ["earnings", "Earnings"], ["depreciation", "Machine Depreciation"], ["maintenance", "Maintenance History"], ["analytics", "Analytics"], ["notifications", "Notifications"], ["reviews", "Reviews"]];
+export const SME_NAV = [["overview", "Overview"], ["explore", "Explore Equipment"], ["saved", "Saved Equipment"], ["requests", "My Requests"], ["proposals", "Partnership Proposals"], ["profile", "Profile"], ["settings", "Settings"]];
+export const SME_MORE = [["active", "Active Rentals"], ["agreements", "Agreements"], ["payments", "Payments"], ["notifications", "Notifications"], ["reviews", "Reviews"], ["/match", "Smart Machine Matching"]];
+/* Old /dash links keep working: they map to the new workspace sections. */
+export const fromDash = (role: string, tab: string) => (role === "provider" ? { "": "overview", machines: "equipment", add: "add-equipment", profile: "company-profile" } as Any : { "": "overview", browse: "explore", profile: "profile" } as Any)[tab] ?? tab;
 
 export function Dashboard({ tab, query }: Any) {
-  const { me } = useApp(); const p = me.role === "provider"; const nav = p ? PROVIDER : RENTER;
-  const title = (nav.find(n => n[0] === tab) || nav[0])[1];
-  const views: Any = { "": <Overview />, requests: <RequestList />, active: <RequestList active />, agreements: <Agreements />, payments: <AllPayments />, notifications: <Notifications />, reviews: <Reviews />, profile: <Profile />,
-    ...(p ? { machines: <Listings />, add: <Editor id={query.get("edit")} />, earnings: <Analytics earnings />, depreciation: <Depreciation />, maintenance: <Maintenance />, analytics: <Analytics /> } : { saved: <Saved /> }) };
-  return <Shell base="/dash" nav={nav.map(n => n[0] === "browse" ? ["../explore", n[1]] : n)} tab={tab} title={title} sub={me.company.name}>{views[tab] || views[""]}</Shell>;
+  const { me } = useApp(); const p = me.role === "provider"; const nav = p ? OWNER_NAV : SME_NAV, more = p ? OWNER_MORE : SME_MORE;
+  const edit = p && tab === "add-equipment" && query.get("edit");
+  const title = edit ? "Edit Equipment" : ([...nav, ...more].find(n => n[0] === tab) || nav[0])[1];
+  const profile = <div className="stack"><CompanySummary /><Profile /></div>;
+  const views: Any = { overview: p ? <OwnerOverview /> : <SmeOverview />, settings: <Settings />, active: <RequestList active />, agreements: <Agreements />, payments: <AllPayments />, notifications: <Notifications />, reviews: <Reviews />,
+    ...(p ? { equipment: <MyEquipment />, "add-equipment": <AddEquipment id={edit} />, requests: <OwnerRequests />, proposals: <OwnerProposals />, utilization: <Utilization />, "company-profile": profile, earnings: <Analytics earnings />, depreciation: <Depreciation />, maintenance: <Maintenance />, analytics: <Analytics /> }
+      : { explore: <Explore embedded query={query} key={query.toString()} />, saved: <SavedEquipment />, requests: <MyRequests query={query} />, proposals: <SmeProposals />, profile }) };
+  return <Shell base={p ? "/owner" : "/sme"} nav={nav} more={more} tab={views[tab] ? tab : "overview"} title={title} sub={<>{me.company.name} · {t(p ? "Equipment Owner / Provider" : "SME / Equipment Renter")}</>}>{views[tab] || views.overview}</Shell>;
 }
-export function Shell({ base, nav, tab, title, sub, children }: Any) {
-  return <div className="shell"><nav className="side" aria-label={t("Dashboard")}>{nav.map(([k, label]: Any) => <Link key={k} to={k.startsWith("..") ? k.slice(2) : base + (k ? "/" + k : "")} className={k === tab ? "on" : ""}>{t(label)}</Link>)}</nav><div className="content"><small>{sub}</small><h1>{t(title)}</h1>{children}</div></div>;
+export function Shell({ base, nav, more = [], tab, title, sub, children }: Any) {
+  const href = (k: string) => k.startsWith("/") ? k : base + "/" + k, item = ([k, label]: Any) => <Link key={k} to={href(k)} className={k === tab ? "on" : ""} aria-current={k === tab ? "page" : undefined}>{t(label)}</Link>;
+  return <div className="shell"><nav className="side" aria-label={t("Dashboard")}><div className="side-main">{nav.map(item)}</div>
+    {!!more.length && <details className="side-more" open={more.some((n: Any) => n[0] === tab) || undefined}><summary>{t("More tools")}</summary><div>{more.map(item)}</div></details>}
+    <div className="side-role"><RoleSwitch compact /></div></nav>
+    <div className="content"><small>{sub}</small><h1>{t(title)}</h1>{children}</div></div>;
 }

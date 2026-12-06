@@ -1,108 +1,62 @@
 # MAKRON — Shared Power. Greater Possibilities.
 
-Industrial machine-sharing marketplace (hackathon demo). All companies, listings, reviews and payments are fictional sample data.
+Industrial machine-sharing marketplace for Bangladesh. **This is a frontend prototype**: every company, listing, request, proposal, verification and figure is fictional demo data kept in the visitor's browser. Screens say so with "Frontend Prototype — Demo Data", "Illustrative Information", "Simulated Request" and "Demo Verification Status" notices.
 
-## Design
-The home hero and navigation follow the owner's interface (video scrubbed by moving the pointer; it loops on touch screens), followed by scrolling sections using the owner's robot images.
-`web/public/media/` holds the media. The video carries its generator's "AI / KlingAI" marks. The two Helvetica Now stylesheet links come from the owner's interface; check you are licensed to use that font. Without them (offline or the hosted link) a Helvetica/Arial fallback is used.
+## Open it
+- **No installation:** double-click `MAKRON.html` (Chrome, Edge or Firefox), then use one of the one-tap demo buttons on the login page.
+- **Static site:** `npm install`, `npm run build`, then serve `web/dist/` with any static server. `npm run dev` rebuilds on every change and serves it at http://127.0.0.1:8000.
 
-## Easiest: no installation
-Double-click `MAKRON.html` to open it in Chrome, Edge or Firefox. Use the one-tap login buttons.
-It is a browser-only copy of the demo: the server logic is ported to `web/src/demo/`, and data is saved only in that browser (no shared database).
-Rebuild it with `python web/oneclick.py` (needs Node). Set HERO_LITE to a smaller encode of the video to keep the file light.
+Data is saved in that browser's localStorage only. **Reset demo** (top bar, or Settings) restores the original data.
 
-## Full version with server and database
-Needs Python 3.10 or newer. The website is already built; Node is not needed to run it.
-
-    pip install -r requirements.txt
-    python run.py
-
-Open http://127.0.0.1:5000. The first run creates and fills the database.
-Reset the demo data: `python run.py --reset` (deletes all data and uploads).
-Tests: `python tests/test_flow.py` (uses a temporary database).
-
-## Company verification
-- **Mandatory at registration:** registered company name, registration number, address, district, contact person, phone, company email, and an answer to whether a CAAB (Civil Aviation Authority of Bangladesh) number legally applies. The CAAB number is required only when the answer is yes. The site does not decide legal applicability; the company declares it and the administrator checks it.
-- **States:** Not submitted → Pending → Under Review → Verified or Rejected (with a reason). Submission needs a registration certificate, plus a CAAB certificate when applicable.
-- **Approval:** the administrator starts the review, accepts each required document, ticks every checklist item, then approves. Checks are manual; no government registry is connected.
-- **Unverified companies** can browse, send requests and save listings as hidden drafts. They cannot publish a listing or accept a rental agreement. Listings of a company that loses verification leave the marketplace.
-- Changing name, registration number, licence number, address, district or CAAB details removes the badge until reviewed again.
-- Documents can be opened only by the owning company and administrators.
-
-## Machine reviews
-Only the renter of a completed rental can review that machine, once per rental. Authors can edit or delete their review. Administrators can hide (with a reason), restore or remove reviews; hidden reviews do not count and cannot be deleted and reposted. Machine pages sort by Most Recent, Highest Rated or Lowest Rated.
-
-## Visitor assistant (chatbot)
-No login needed; English and Bangla. **By default it is rule based, not AI** (keywords in `server/bot.json`). It recommends only machines that are currently listed, asks a follow-up when unclear, and says when nothing fits. Budgets are read as BDT per day. Administrators see usage under Chat Assistant; no account or network address is stored, and emails and long numbers are masked.
-
-Optional AI reading of questions (server version only): set `ANTHROPIC_API_KEY` (and optionally `MAKRON_AI_MODEL`, default `claude-haiku-5-5`). The model only classifies the sentence into sector, category, location, budget and usage; replies and machines still come from the database, and any failure falls back to the rules. Visitors' messages are then sent to that service. This path is tested with a stand-in, **not against the real API**. Keep the key on the server only.
-
-## Upgrading an existing database
-Starting the new version adds the new columns, tables and the Construction categories without deleting data. Back up `data/` first. Existing companies that are not Verified will have their listings hidden until verified. To get the new sample data instead, run `python run.py --reset` (erases everything).
-
-## Demo logins (password for all: Demo@1234)
-| Role | Email |
-|---|---|
-| Admin | admin@makron.demo |
-| Provider | provider@makron.demo (also steel@, pharma@, agro@, paper@, plastic@) |
-| Renter | renter@makron.demo (also builder@, foods@) |
-| Awaiting verification | newfactory@makron.demo (provider, Pending), newbuyer@makron.demo (renter, Under Review) |
-
-## Five-minute demo script
-0. Logged out, open the chat bubble: "I need machines for garment production." Then log in as admin and show Company Verification.
-1. Log in as provider: Add New Machine, Preview, Publish.
-2. Log in as admin (second browser or private window): Machine Listings, Approve.
-3. Log in as renter: Explore Machines, open it, Request Rental (on-site).
-4. Provider: Accept Request (or propose a new price), Accept final agreement.
-5. Renter: Accept final agreement, pay the 40% advance (demo).
-6. Provider: Start rental, Mark work completed. Renter: pay the 60%, review.
-7. Show Analytics, Machine Depreciation, the SDG 9 page, Bangla and dark mode.
-
-## Environment variables (all optional)
-| Name | Default | Meaning |
+## Demo accounts (one tap, no password)
+| Button | Account | Lands on |
 |---|---|---|
-| PORT | 5000 | Port |
-| HOST | 127.0.0.1 | Use 0.0.0.0 to open from a phone on the same Wi-Fi |
-| MAKRON_DEMO | 1 | 0 disables demo payments, on-screen codes/reset tokens and early rental start |
-| MAKRON_SECRET | generated in data/secret.key | Session signing key |
-| MAKRON_HTTPS | 0 | 1 marks cookies Secure |
-| MAKRON_DATA | ./data | Database and uploads folder |
-| ANTHROPIC_API_KEY | unset | Turns on AI reading of chat questions |
-| MAKRON_AI_MODEL | claude-haiku-5-5 | Model used for that |
+| Provider Demo | Bengal Precision Works (equipment owner) | `#/owner/overview` |
+| Renter Demo | Padma Metal & Engineering SME | `#/sme/overview` |
+| Admin Demo | Platform Administrator | `#/admin/overview` |
 
-**Do not put this on the public internet as it is.** Demo mode shows password-reset tokens on screen and the seeded accounts (including admin) share a known password. A real deployment needs MAKRON_DEMO=0, new accounts, HTTPS and a production server.
+The role switch in the top bar and in each workspace's side menu changes account without losing data, so a request sent as the renter appears straight away in the provider's Rental Requests. The original MAKRON sample accounts (for example `provider@makron.demo`) are still in the data and reachable from the admin pages.
 
-## Architecture
-- `web/src` React + TypeScript single-page app. `styles.css` holds the design system and both themes. `bn.txt` holds all Bangla interface text (English text is the key).
-- `server/app.py` Flask JSON API: session login, role checks, workflow rules. Writes are serialised to prevent double booking and double payment.
-- `server/rules.py` payments, depreciation, price suggestion and matching as pure functions.
-- `server/db.py` SQLite schema. Money is stored as whole paisa.
-- `server/pdf.py` agreement and receipt PDFs.
-- Payment processing is isolated in the `pay` route; replace it to connect a real gateway.
+## Workspaces
+**Provider** (`#/owner/…`): Overview · My Equipment · Add Equipment · Rental Requests · Partnership Proposals · Asset Utilization · Company Profile · Settings. Earlier MAKRON tools (active rentals, agreements, payments, earnings, depreciation, maintenance, analytics, notifications, reviews) are under **More tools**.
 
-Rebuild the front end after edits: `npm install` then `npm run build` (macOS/Linux, or Git Bash on Windows).
+**Renter** (`#/sme/…`): Overview · Explore Equipment · Saved Equipment · My Requests (All / Fixed Rental / Partnerships) · Partnership Proposals · Profile · Settings, plus More tools.
 
-## Mobile
-The site is mobile-first with a bottom tab bar, and has a web app manifest and service worker, sharing the same backend. It is **not** a native Android/iOS app. Installing it to a phone's home screen as an app generally requires serving it over HTTPS.
+**Admin** (`#/admin/…`): Overview (six verification statistics) · Provider Verification · Renter Verification · Settings. Each verification page has separate Pending and Approved lists, a details view, a checklist before approval, and confirmations for approve, reject and request-information. Statuses: Pending, Under Review, Approved, Rejected, Additional Information Requested. The details view can open the company's own profile (a demo sign-in) to show the result from its side. Earlier admin tools are under More tools.
 
-## Business rules and assumptions
-- On-site fixed rent: 40% before start, 60% after completion. Off-site: 100% of the rental charge before collection.
-- Profit share: no 40/100 rule. An agreed advance is credited against the provider's share (**assumption: confirm this**).
-- Monthly rates count each started 30-day block. Analytics and SDG hours assume 8 hours per day.
-- Depreciation: straight line, by completed months since purchase, never below salvage value. Not market value.
-- Matching is rule-based, not AI.
-- Refunds are never automatic; an administrator records the decision.
+Shared pages: the public marketplace (`#/explore`), machine details with **Fixed Rental** and **Production Partnership** panels, the rental request form (`#/machines/:id/rent`), the partnership proposal form (`#/machines/:id/propose`) with a live revenue / profit-share calculation, and request and proposal pages (`#/requests/:id`, `#/proposals/:id`) with a status tracker and history.
 
-## Not done or demo only
-- `MAKRON_Developer_Workflow.pdf` was not provided; rules follow the written brief. Check them against the PDF.
-- Native mobile app. PostgreSQL (SQLite is used so it runs with no database setup).
-- Real payment gateway, email/SMS and live map (all labelled demo).
-- Real machine photos: illustrations appear until a provider uploads photos.
-- Messaging refreshes every 8 seconds; it is not real-time push.
-- PDFs are English only and may not render Bangla text typed by users. Seeded content, machine names, user-written text and a few messages containing numbers stay in English.
-- Bangla wording should be reviewed by a native speaker.
-- Theme and language are saved per browser, not synced to the account.
-- Administrators manage subcategories; the nine main industries (including Construction) are fixed.
-- Company details and documents are access-controlled but not encrypted at rest. Uploaded files are type-checked but not virus-scanned.
-- The rule-based assistant understands listed keywords only; unusual wording gets a follow-up question.
-- Contact page shows a demo address; there is no contact form.
+## Demo data
+- 28 marketplace listings in 9 equipment categories: MAKRON's original machines plus the reference catalogue (Bengal Precision Works, Delta Polymer, Apex Textile, Metro Metal Works, Coastal Packaging).
+- Rental requests REQ-2026-101 to 103 and partnership proposals PRP-2026-201 to 203; codes for new records continue from there.
+- Asset utilization for Bengal Precision Works: CNC Milling 80% / 20%, CNC Turning Lathe 45% / 55%, Hydraulic CNC Press Brake 30% / 70%, Precision Surface Grinder 65% / 35%. These are illustrative; no live machine monitoring is connected.
+- Partnership maths: direct costs = raw materials + labour + electricity/operating + other agreed costs; profit = revenue − direct costs; owner share = revenue × % (revenue share) or max(profit, 0) × % (profit share). Money is kept in whole paisa.
+
+## Demonstration journeys
+| | Journey |
+|---|---|
+| A | Provider adds equipment (with image, fixed rental and partnership) → it appears in My Equipment and the marketplace, and the Overview count rises |
+| B | Renter searches "CNC", filters by location, requests a fixed rental with an estimate → provider approves → renter sees Approved |
+| C | Renter proposes a production partnership with a live share calculation → provider accepts (or negotiates or rejects) → renter sees the new status |
+| D | Admin approves a pending provider with the checklist → it moves to Approved Providers, statistics update, its company profile shows Approved |
+| E | Same for a pending renter |
+| F | Provider reviews Asset Utilization and uses Adjust Terms → availability and rate update |
+
+## Tests
+- `npm test` — the simulated data layer (money rules, catalogue, role switching, seed records, rental and partnership workflows, terms, verification, settings).
+- `npm run e2e` — journeys A–F in a real browser against `MAKRON.html` (needs Playwright with Chromium: `npm i -D playwright && npx playwright install chromium`). Run `npm run build` first.
+- `npm run typecheck` — TypeScript.
+
+## Structure
+- `web/src/main.tsx` routes and layout; `lib.tsx` shared helpers; `styles.css` the design system and both themes; `bn.txt` all Bangla interface text (English text is the key; `build.mjs` turns it into `i18n.ts`).
+- `web/src/owner.tsx`, `sme.tsx`, `verify.tsx`, `partner.tsx`, `settings.tsx`, `ui.tsx`, `charts.tsx` — the provider, renter and admin workspaces, the rental and partnership flows, settings, shared interface pieces and charts.
+- `web/src/demo/` — the simulated data layer that stands in for a backend: `server.ts` (rules and routes), `seed.json` (original MAKRON data), `extra.ts` (reference catalogue, demo accounts, requests, proposals and verification records), `bot.ts` (rule-based visitor assistant).
+- `web/public/images/equipment/` — machine photographs and `credits.csv`.
+
+The earlier Flask server, database and PDF generator were removed to keep this a frontend-only prototype. They are in the git history (commit `2e02820`).
+
+## Not included (by design)
+No backend, real authentication or database; no real company verification, payments, transactions or contracts; no real messaging or cloud uploads (files picked on a device stay in the browser); no AI or machine learning (matching and the visitor assistant are rule based). Bangla wording should be reviewed by a native speaker.
+
+## Photos and fonts
+Machine photos come from Wikimedia Commons under the licences listed in `web/public/images/equipment/credits.csv`, or were supplied by the project owner (marked NOT VERIFIED there). They show the same kind of machine, not necessarily the exact model listed. A listing without a photo shows an illustration. The two Helvetica Now stylesheet links come from the owner's interface; check you are licensed to use that font. Without them, Helvetica or Arial is used.

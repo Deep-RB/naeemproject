@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { verificationLabel } from "./ui";
 import { t, num, date, api, upload, useApp, useLoad, Load, Link, Badge, Form, useRun, Table, Empty, FileLink, Stars, Rating, Ask, Any } from "./lib";
 
 export const DOC_TYPES = ["Company registration certificate", "Trade licence", "CAAB certificate", "Address proof", "Authorised person ID", "Other"];
@@ -34,21 +35,21 @@ export function MachineReviews({ id, canReview, changed }: Any) {
 export function VerifyNotice({ text }: { text?: string }) {
   const { me } = useApp(); const s = me?.company?.status;
   if (!me || me.role === "admin" || s === "Verified") return null;
-  return <div className="banner verify" role="note"><b>{t(s === "Pending" || s === "Under Review" ? "Verification in progress" : s === "Rejected" ? "Verification was rejected" : "Your company is not verified")}</b>
+  return <div className="banner verify" role="note"><b>{t(s === "Pending" || s === "Under Review" ? "Verification in progress" : s === "Rejected" ? "Verification was rejected" : s === "Additional Information Requested" ? "Additional information requested" : "Your company is not verified")}</b>
     <p>{t(text || (me.role === "provider" ? "Listings can be saved but are published only after your company is verified. Rental agreements also need verification." : "You can browse and send requests. Accepting a rental agreement needs a verified company."))} {t("Verification confirms who each company is before machines and agreements change hands.")}</p>
-    <Link className="btn sm" to="/dash/profile">{t("Go to verification")}</Link></div>;
+    <Link className="btn sm" to="/profile">{t("Go to verification")}</Link></div>;
 }
 
 export function Verification() {
   const { refreshMe } = useApp(); const q = useLoad("/api/company/verification"); const [busy, run] = useRun(); const [type, setType] = useState(DOC_TYPES[0]);
   return <div className="card pad"><h2>{t("Company Verification")}</h2><Load q={q}>{v => <>
-    <p><Badge v={v.status === "Unverified" ? "Not submitted" : v.status} /></p>
-    {v.status === "Rejected" && <p className="banner">{t("Reason")}: {v.note}</p>}
-    <p className="muted">{t({ Unverified: "Upload the required documents and submit them for review.", Pending: "Submitted. Waiting for an administrator to start the review.", "Under Review": "An administrator is reviewing your information.", Verified: "Your company is verified. Changing identity details removes the badge until it is reviewed again.", Rejected: "Correct the problem, upload new documents and submit again." }[v.status as string] || "")}</p>
+    <p className="row"><span className="muted">{t("Demo Verification Status")}:</span> <Badge v={verificationLabel(v.status)} /></p>
+    {["Rejected", "Additional Information Requested"].includes(v.status) && v.note && <p className="banner">{t(v.status === "Rejected" ? "Reason" : "Information requested")}: {v.note}</p>}
+    <p className="muted">{t({ Unverified: "Upload the required documents and submit them for review.", Pending: "Submitted. Waiting for an administrator to start the review.", "Under Review": "An administrator is reviewing your information.", Verified: "Your company is approved in the demo. Changing identity details removes the badge until it is reviewed again.", Rejected: "Correct the problem, upload new documents and submit again.", "Additional Information Requested": "The administrator asked for more information. Update your details or documents and submit again." }[v.status as string] || "")}</p>
     <h3>{t("Required documents")}</h3><ul className="checks">{v.required.map((d: string) => <li key={d} className={v.missing.includes(d) ? "" : "ok"}>{v.missing.includes(d) ? "○" : "✓"} {t(d)}</li>)}</ul>
     <Table empty="No documents uploaded" head={["Document", "File", "Status"]} rows={v.documents.map((d: Any) => [t(d.doc_type || "Other"), <FileLink id={d.id}>{d.original}</FileLink>, <><Badge v={d.review} />{d.note && <p className="note">{d.note}</p>}</>])} />
     <div className="fields"><label><span>{t("Document type")}</span><select value={type} onChange={e => setType(e.target.value)}>{DOC_TYPES.map(d => <option key={d} value={d}>{t(d)}</option>)}</select></label>
       <label><span>{t("Choose file")} (PDF/PNG/JPG)</span><input type="file" accept=".pdf,.png,.jpg,.jpeg" disabled={busy} onChange={async e => { const input = e.target, f = input.files?.[0]; if (f && await run(() => upload(f, "doc", type), "File uploaded")) q.reload(); input.value = ""; }} /></label></div>
-    {["Unverified", "Rejected"].includes(v.status) && <button className="btn" disabled={busy} onClick={async () => { if (await run(async () => { await api("/api/company/submit", "POST", {}); await refreshMe(); }, "Sent for verification")) q.reload(); }}>{t("Submit for verification")}</button>}
-    {!!v.history.length && <><h3>{t("Status history")}</h3><ol className="timeline">{v.history.map((h: Any, i: number) => <li key={i}><b>{t(h.status === "Unverified" ? "Not submitted" : h.status)}</b><small>{date(h.at)}</small>{h.note && <span>{t(h.note)}</span>}</li>)}</ol></>}</>}</Load></div>;
+    {["Unverified", "Rejected", "Additional Information Requested"].includes(v.status) && <button className="btn" disabled={busy} onClick={async () => { if (await run(async () => { await api("/api/company/submit", "POST", {}); await refreshMe(); }, "Sent for verification")) q.reload(); }}>{t("Submit for verification")}</button>}
+    {!!v.history.length && <><h3>{t("Status history")}</h3><ol className="timeline">{v.history.map((h: Any, i: number) => <li key={i}><b>{t(verificationLabel(h.status))}</b><small>{date(h.at)}</small>{h.note && <span>{t(h.note)}</span>}</li>)}</ol></>}</>}</Load></div>;
 }

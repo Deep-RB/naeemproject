@@ -2,8 +2,11 @@ import React, { useState } from "react";
 import { t, num, money, date, api, useApp, useLoad, Load, Link, Badge, Form, useRun, Table, More, Doc, FileLink, Stats, Bars, Rating, Stars, Verified, Ask, Any } from "./lib";
 import { Shell } from "./dash";
 import { ImpactStats } from "./public";
+import { AdminOverview, VerificationQueue } from "./verify";
+import { Settings } from "./settings";
 
-const NAV = [["", "Platform Analytics"], ["users", "Users"], ["companies", "Company Verification"], ["machines", "Machine Listings"], ["categories", "Categories"], ["requests", "Rental Requests"], ["agreements", "Agreements"], ["payments", "Payments"], ["reviews", "Reviews"], ["chat", "Chat Assistant"], ["disputes", "Disputes"], ["settings", "Platform Settings"]];
+export const ADMIN_NAV = [["overview", "Overview"], ["providers", "Provider Verification"], ["renters", "Renter Verification"], ["settings", "Settings"]];
+const MORE = [["analytics", "Platform Analytics"], ["companies", "All companies"], ["users", "Users"], ["machines", "Machine Listings"], ["categories", "Categories"], ["requests", "Rental Requests"], ["agreements", "Agreements"], ["payments", "Payments"], ["reviews", "Reviews"], ["chat", "Chat Assistant"], ["disputes", "Disputes"]];
 const CHECKS: Any = { identity: "Company identity matches the documents", registration: "Registration number matches the certificate", address: "Company address is confirmed", contact: "Contact person and details are plausible", caab: "CAAB number matches the CAAB certificate" };
 function Company({ c, act, busy }: Any) {
   const [checks, set] = useState<string[]>([]); const [note, setNote] = useState("");
@@ -30,13 +33,17 @@ function Companies({ list, act, busy }: Any) {
     {shown.length ? shown.map((c: Any) => <Company key={c.id} c={c} act={act} busy={busy} />) : <Table head={[]} rows={[]} empty="No companies in this list" />}</>;
 }
 
-export function Admin({ tab }: Any) {
+export function Admin({ tab, query }: Any) {
   const { meta, refreshMeta } = useApp(); const q = useLoad("/api/admin"); const [busy, run] = useRun(); const [role, setRole] = useState("");
   const act = async (data: Any) => { await run(() => api("/api/admin", "POST", data), "Updated"); q.reload(); refreshMeta(); };
   const B = (label: string, data: Any) => <button className="btn ghost sm" disabled={busy} onClick={() => act(data)}>{t(label)}</button>;
-  return <Shell base="/admin" nav={NAV} tab={tab} title={(NAV.find(n => n[0] === tab) || NAV[0])[1]} sub={t("Administration")}><Load q={q}>{d => {
+  const all = [...ADMIN_NAV, ...MORE], key = all.some(n => n[0] === tab) ? tab : "overview";
+  return <Shell base="/admin" nav={ADMIN_NAV} more={MORE} tab={key} title={all.find(n => n[0] === key)![1]} sub={t("Platform Administrator · MAKRON demo")}><Load q={q}>{d => {
     const v: Any = {
-      "": () => <ImpactStats d={d.stats} />,
+      overview: () => <AdminOverview d={d} />,
+      providers: () => <VerificationQueue key="p" d={d} role="provider" reload={q.reload} query={query} />,
+      renters: () => <VerificationQueue key="r" d={d} role="renter" reload={q.reload} query={query} />,
+      analytics: () => <ImpactStats d={d.stats} />,
       users: () => <><select aria-label={t("Role")} value={role} onChange={e => setRole(e.target.value)}><option value="">{t("All users")}</option><option value="provider">{t("Providers")}</option><option value="renter">{t("Renters")}</option></select>
         <Table head={["Name", "Email", "Role", "Company", "Account", ""]} rows={d.users.filter((u: Any) => !role || u.role === role).map((u: Any) => [u.name, u.email, t(u.role), u.company || "—", t(u.suspended ? "Suspended" : "Active"), u.role !== "admin" && B(u.suspended ? "Restore" : "Suspend", { action: "suspend", id: u.id })])} /></>,
       companies: () => <Companies list={d.companies} act={act} busy={busy} />,
@@ -55,7 +62,7 @@ export function Admin({ tab }: Any) {
         <h2>{t("Recent questions")}</h2><p className="muted note">{t("No account or network address is stored. Emails and long numbers are masked.")}</p><Table empty="No questions yet" head={["Date", "Question", "Sector", "Results", "Engine"]} rows={d.chat.recent.map((x: Any) => [date(x.at), x.query, x.industry ? t(x.industry) : "—", num(x.results), x.engine === "ai" ? "AI" : t("Rules")])} /></>,
       disputes: () => !d.disputes.length ? <Table head={[]} rows={[]} empty="No disputes or complaints" /> : <>{d.disputes.map((x: Any) => <More key={x.id} open={x.status === "Open"} title={`#${x.request_id} · ${t(x.category)} · ${t(x.status)}`}><p>{x.author_name}: {x.details}</p><p><Link to={"/requests/" + x.request_id}>{t("Open")}</Link> {x.evidence_id && <FileLink id={x.evidence_id}>{t("Evidence")}</FileLink>}</p>
         <Form submit="Save decision" initial={{ status: x.status === "Open" ? "Under Review" : x.status, resolution: x.resolution || "", refund: x.refund }} fields={[["status", "Status", "select*", ["Under Review", "Resolved", "Rejected"]], ["refund", "Refund Status", "select*", ["Not decided", "No refund", "Refund pending", "Refunded (demo)"]], ["cancel_booking", "Cancel the booking", "select", [["1", "Yes"]]], ["resolution", "Resolution under the agreed terms", "area*"]]} onSubmit={async (y: Any) => { await api("/api/admin", "POST", { ...y, action: "dispute", id: x.id }); q.reload(); }} /></More>)}</>,
-      settings: () => <Form submit="Save changes" initial={d.settings} fields={[["require_approval", "New listings need admin approval", "select*", [["1", "Yes"], ["0", "No"]]], ["cancellation_policy", "Cancellation Policy", "area*"], ["contact_email", "Contact email", "email*"]]} onSubmit={async (y: Any) => { await api("/api/admin", "POST", { ...y, action: "settings" }); q.reload(); refreshMeta(); }} />,
+      settings: () => <div className="stack"><Settings /><div className="card pad"><h2>{t("Platform settings")}</h2><Form submit="Save changes" initial={d.settings} fields={[["require_approval", "New listings need admin approval", "select*", [["1", "Yes"], ["0", "No"]]], ["cancellation_policy", "Cancellation Policy", "area*"], ["contact_email", "Contact email", "email*"]]} onSubmit={async (y: Any) => { await api("/api/admin", "POST", { ...y, action: "settings" }); q.reload(); refreshMeta(); }} /></div></div>,
     };
-    return (v[tab] || v[""])(); }}</Load></Shell>;
+    return v[key](); }}</Load></Shell>;
 }

@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { t, num, money, api, upload, useApp, useLoad, Load, Link, go, Fields, Form, Badge, Stats, Empty, useRun, More, demo, asset, Any } from "./lib";
 import { Grid, Art } from "./market";
 import { DOC_TYPES } from "./trust";
+import { roleHome } from "./ui";
 
 export const STEPS = [["List or search", "Providers list idle machines. Renters search by industry, place, price and dates."], ["Request and negotiate", "Send a request, agree on price and dates, and clarify details in messages."], ["Agree, then pay", "Both parties accept the same agreement version before any payment opens."], ["Produce and review", "Use the machine, complete the rental and review each other."]];
 export const WHY = [["Access without purchase", "Pay for the time you need instead of buying costly equipment."], ["Earn from idle capacity", "Turn unused machine hours into rental income."], ["Clear agreements", "Responsibilities, payment terms and versions are recorded."], ["Company verification", "Administrators review trade documents before marking a company verified."]];
@@ -23,10 +24,10 @@ export function Page({ name }: { name: string }) {
 export function Login() {
   const { refreshMe, toast, meta } = useApp(); const [forgot, set] = useState(false); const [token, setToken] = useState("");
   return <section className="wrap narrow"><div className="card pad">{!forgot ? <><h1>{t("Login")}</h1>
-    <Form submit="Login" ok="" fields={[["email", "Email", "email*"], ["password", "Password", "password*"]]} onSubmit={async (v: Any) => { const u = await api("/api/login", "POST", v); await refreshMe(); go(u.role === "admin" ? "/admin" : "/dash"); }} />
-    {demo() && <div className="stack quick"><b>{t("One-tap demo login")}</b>{[["provider", "Machine Provider"], ["renter", "Machine Renter"], ["admin", "Administrator"]].map(([k, l]) => <button key={k} className="btn ghost" onClick={async () => { try { await api("/api/login", "POST", { email: k + "@makron.demo", password: "Demo@1234" }); await refreshMe(); go(k === "admin" ? "/admin" : "/dash"); } catch (e: Any) { toast(e.message, true); } }}>{t(l)}</button>)}</div>}
+    <Form submit="Login" ok="" fields={[["email", "Email", "email*"], ["password", "Password", "password*"]]} onSubmit={async (v: Any) => { const u = await api("/api/login", "POST", v); await refreshMe(); go(roleHome(u)); }} />
+    {demo() && <div className="stack quick"><b>{t("One-tap demo access")}</b>{[["provider", "Provider Demo", "Bengal Precision Works"], ["renter", "Renter Demo", "Padma Metal & Engineering SME"], ["admin", "Admin Demo", "Platform Administrator"]].map(([k, l, who]) => <button key={k} className="btn ghost demo-login" onClick={async () => { try { const u = await api("/api/demo/switch", "POST", { role: k }); await refreshMe(); go(roleHome(u)); } catch (e: Any) { toast(e.message, true); } }}><b>{t(l)}</b><small>{t(who)}</small></button>)}<p className="muted note">{t("Demo accounts need no real authentication. Do not enter real passwords or documents.")}</p></div>}
     <button className="link" onClick={() => set(true)}>{t("Forgot Password")}</button>
-    {meta.demo && <div className="note"><b>{t("Demo accounts")}</b> ({t("password")}: <code>Demo@1234</code>)<br />provider@makron.demo · renter@makron.demo · admin@makron.demo</div>}</>
+    {meta.demo && <div className="note"><b>{t("Demo accounts")}</b> ({t("password")}: <code>Demo@1234</code>)<br />bengal@makron.demo · padmametal@makron.demo · admin@makron.demo<br /><small className="muted">{t("Also available")}: provider@makron.demo · renter@makron.demo</small></div>}</>
     : <><h1>{t("Password Reset")}</h1>{!token ? <Form submit="Send reset link" ok="" fields={[["email", "Email", "email*"]]} onSubmit={async (v: Any) => { const r = await api("/api/forgot", "POST", v); if (r.demo_token) setToken(r.demo_token); else toast("If the account exists, reset instructions were issued"); }} />
       : <><p className="banner">{t("DEMO: no email is sent. Set the new password here.")}</p><Form submit="Set new password" ok="Password updated" fields={[["password", "New password (8+ characters)", "password*"]]} onSubmit={async (v: Any) => { await api("/api/reset", "POST", { ...v, token }); setToken(""); set(false); }} /></>}
       <button className="link" onClick={() => { set(false); setToken(""); }}>{t("Back to login")}</button></>}</div></section>;
@@ -55,7 +56,7 @@ export function Register({ query }: Any) {
         for (const [type, f] of chosen) await upload(f, "doc", type);
         if (required.every(type => docs[type])) await api("/api/company/submit", "POST", {});
       } finally { await refreshMe(); }
-      go(required.every(type => docs[type]) ? (v.role === "provider" ? "/dash/add" : "/explore") : "/dash/profile");
+      go(required.every(type => docs[type]) ? (v.role === "provider" ? "/owner/add-equipment" : "/sme/explore") : v.role === "provider" ? "/owner/company-profile" : "/sme/profile");
     }, "Account created");
   };
   return <section className="wrap narrow"><h1>{t("Create account")}</h1><ol className="progress">{names.map((n, i) => <li key={n} className={i + 1 <= step ? "on" : ""} aria-current={i + 1 === step ? "step" : undefined}><i>{num(i + 1)}</i>{t(n)}</li>)}</ol>

@@ -21,7 +21,7 @@ export const today = () => { const d = new Date(); return new Date(d.getTime() -
 
 /* In the one-click build a browser backend replaces the server. */
 export const demo = (): Any => (globalThis as Any).MAKRON_DEMO;
-export const asset = (name: string): string => (globalThis as Any).MAKRON_ASSETS?.[name] || "/" + name;
+export const asset = (name: string): string => /^(https?:|data:|blob:)/.test(name) ? name : (globalThis as Any).MAKRON_ASSETS?.[name] || name;
 export const fileUrl = (id: number): string => demo() ? demo().fileOf(id)?.data || "" : "/files/" + id;
 async function save(filename: string, data: Blob) {
   const d = await (window as Any).claude?.use?.("downloads");
@@ -87,7 +87,7 @@ export function Ask({ label, reason, busy, onYes }: Any) {
 }
 export const Stars = ({ v }: { v: number }) => <span className="stars" role="img" aria-label={`${num(v)} / ${num(5)}`}><span aria-hidden="true">★★★★★</span><i aria-hidden="true" style={{ width: v * 20 + "%" }}>★★★★★</i></span>;
 export const Rating = ({ average, count }: Any) => count ? <span className="rating"><Stars v={average} /> <b>{new Intl.NumberFormat(LANG === "bn" ? "bn-BD" : "en-IN", { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(average)}</b> <small>({num(count)} {t(count === 1 ? "review" : "reviews")})</small></span> : <span className="rating"><small>{t("No reviews yet")}</small></span>;
-export const Verified = ({ status }: { status: string }) => status === "Verified" ? <span className="verified">✓ {t("Verified company")}</span> : <Badge v={status === "Unverified" ? "Not verified" : status} />;
+export const Verified = ({ status }: { status: string }) => status === "Verified" ? <span className="verified" title={t("Demo Verification Status: simulated, not a real-world verification")}>✓ {t("Verified (demo)")}</span> : <Badge v={status === "Unverified" ? "Not verified" : status} />;
 
 export function useRun() {
   const { toast, refresh } = useApp();

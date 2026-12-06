@@ -1,1 +1,22 @@
-{"name":"makron-web","private":true,"scripts":{"build":"sh build.sh"},"dependencies":{"react":"^19.2.0","react-dom":"^19.2.0"},"devDependencies":{"esbuild":"^0.28.0"}}
+{
+  "name": "makron-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "typecheck": "tsc --noEmit -p .",
+    "test": "node tests/run.mjs",
+    "e2e": "node tests/journeys.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^7.0.0"
+  }
+}
