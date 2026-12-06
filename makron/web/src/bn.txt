@@ -1,0 +1,898 @@
+100% of the agreed rental charge before collecting the machine|মেশিন সংগ্রহের আগে সম্মত ভাড়ার ১০০%
+40% advance before usage, remaining 60% after the work is finished|ব্যবহারের আগে ৪০% অগ্রিম, কাজ শেষে বাকি ৬০%
+Profit share. Any agreed advance is paid before start and credited against the provider's share|মুনাফা ভাগ। সম্মত অগ্রিম শুরুর আগে পরিশোধ হবে এবং প্রদানকারীর অংশ থেকে সমন্বয় হবে
+A demo payment was recorded|একটি ডেমো পেমেন্ট রেকর্ড হয়েছে
+A transparent rule-based score, not AI: type 30, capacity 20, location 15, budget 15, dates 15, rating up to 5.|এটি এআই নয়, স্বচ্ছ নিয়মভিত্তিক স্কোর: ধরন ৩০, ক্ষমতা ২০, অবস্থান ১৫, বাজেট ১৫, তারিখ ১৫, রেটিং সর্বোচ্চ ৫।
+About|আমাদের সম্পর্কে
+Accept final agreement|চূড়ান্ত চুক্তি গ্রহণ করুন
+Accepted|গৃহীত
+Accepted by provider|প্রদানকারী গ্রহণ করেছেন
+Access the machines you need. Share the capacity you have. Build more with less.|প্রয়োজনের মেশিন ব্যবহার করুন। আপনার সক্ষমতা ভাগ করুন। কম খরচে বেশি গড়ুন।
+Access without purchase|না কিনেই ব্যবহার
+Account|অ্যাকাউন্ট
+Accumulated Depreciation|পুঞ্জীভূত অবচয়
+Actions|কার্যক্রম
+Active|সক্রিয়
+Active Rentals|চলমান ভাড়া
+Add New Machine|নতুন মেশিন যোগ করুন
+Add category|ক্যাটাগরি যোগ করুন
+Add record|রেকর্ড যোগ করুন
+Add service record|সার্ভিস রেকর্ড যোগ করুন
+Additional Conditions|অতিরিক্ত শর্ত
+Additional Requirements|অতিরিক্ত প্রয়োজন
+Administration|প্রশাসন
+Administrators review trade documents before marking a company verified.|কোম্পানি যাচাইকৃত করার আগে প্রশাসক ব্যবসায়িক নথি পরীক্ষা করেন।
+Advance Amount|অগ্রিমের পরিমাণ
+Advance Payment|অগ্রিম পেমেন্ট
+Agree, then pay|সম্মতি, তারপর পেমেন্ট
+Agreement Duration|চুক্তির মেয়াদ
+Agreement Terms|চুক্তির শর্ত
+Agreement type|চুক্তির ধরন
+Agreements|চুক্তিসমূহ
+Alerts|সতর্কতা
+All figures come from records in this demo database. Hours assume 8 working hours per rental day. Economic value is the sum of charges on completed rentals. No environmental or carbon figures are claimed.|সব সংখ্যা এই ডেমো ডেটাবেসের রেকর্ড থেকে নেওয়া। প্রতি ভাড়া দিনে ৮ কর্মঘণ্টা ধরা হয়েছে। অর্থনৈতিক মূল্য হলো সম্পন্ন ভাড়ার মোট চার্জ। পরিবেশ বা কার্বন সংক্রান্ত কোনো দাবি করা হয়নি।
+All users|সব ব্যবহারকারী
+Amount|পরিমাণ
+Amount in BDT|টাকায় পরিমাণ
+An estimate, not a mandatory market price. You decide the rate on your listing.|এটি একটি অনুমান, বাধ্যতামূলক বাজারদর নয়। আপনার তালিকার ভাড়া আপনিই ঠিক করবেন।
+Analytics|বিশ্লেষণ
+Annual Depreciation|বার্ষিক অবচয়
+Annual depreciation (BDT)|বার্ষিক অবচয় (টাকা)
+Annual maintenance cost (BDT)|বার্ষিক রক্ষণাবেক্ষণ খরচ (টাকা)
+Approve|অনুমোদন
+Asset Value History|সম্পদমূল্যের ইতিহাস
+Assumes 8 hours per day; blocked days are excluded from available time.|দিনে ৮ ঘণ্টা ধরা হয়েছে; ব্লক করা দিন প্রাপ্য সময় থেকে বাদ।
+At the provider's factory: 40% advance and 60% after the work. At the renter's factory: 100% of the rental charge before collection. It is never the purchase price of the machine.|প্রদানকারীর কারখানায়: ৪০% অগ্রিম ও কাজ শেষে ৬০%। ভাড়াটিয়ার কারখানায়: সংগ্রহের আগে ভাড়ার ১০০%। এটি কখনোই মেশিনের ক্রয়মূল্য নয়।
+Author|লেখক
+Availability|প্রাপ্যতা
+Availability Calendar|প্রাপ্যতা ক্যালেন্ডার
+Available Machines|প্রাপ্য মেশিন
+Available from|প্রাপ্য শুরু
+Available to|প্রাপ্য শেষ
+Available today|আজ প্রাপ্য
+Barishal|বরিশাল
+Before payment it cancels immediately. After confirmation an administrator reviews it. Refunds are not automatic.|পেমেন্টের আগে সঙ্গে সঙ্গে বাতিল হয়। নিশ্চিত হওয়ার পর প্রশাসক পর্যালোচনা করেন। রিফান্ড স্বয়ংক্রিয় নয়।
+Block dates|তারিখ ব্লক করুন
+Blow Molding|ব্লো মোল্ডিং
+Bogura|বগুড়া
+Booked Hours|বুকিং ঘণ্টা
+Booked days ÷ listed machine days, last 90 days|বুকিং দিন ÷ তালিকাভুক্ত মেশিন দিন, শেষ ৯০ দিন
+Booked today|আজ বুকড
+Both|উভয়
+Both parties accept the same agreement version before any payment opens.|পেমেন্ট চালুর আগে উভয় পক্ষ একই চুক্তি সংস্করণ গ্রহণ করে।
+Both parties accepted|উভয় পক্ষ গ্রহণ করেছে
+Brand|ব্র্যান্ড
+Browse Machines|মেশিন খুঁজুন
+Budget (BDT)|বাজেট (টাকা)
+Budget|বাজেট
+Business Registration Number|ব্যবসা নিবন্ধন নম্বর
+Businesses Supported|সহায়তাপ্রাপ্ত ব্যবসা
+Calculate estimate|অনুমান হিসাব করুন
+Calculated from the records in this demo database.|এই ডেমো ডেটাবেসের রেকর্ড থেকে হিসাব করা।
+Cancel this rental|এই ভাড়া বাতিল করুন
+Cancellation Policy|বাতিল নীতি
+Cancellation Terms|বাতিলের শর্ত
+Cancellation reason|বাতিলের কারণ
+Capacity Unit|ক্ষমতার একক
+Capsule Processing|ক্যাপসুল প্রসেসিং
+Categories|ক্যাটাগরি
+Category|ক্যাটাগরি
+Cement|সিমেন্ট
+Charge|চার্জ
+Charge = rate × units. Monthly rates count each started 30-day block.|চার্জ = হার × একক। মাসিক হারে প্রতিটি শুরু হওয়া ৩০ দিন গণনা হয়।
+Chattogram|চট্টগ্রাম
+Choose Your Role|আপনার ভূমিকা বেছে নিন
+City|শহর
+City or district|শহর বা জেলা
+Clear agreements|স্পষ্ট চুক্তি
+Clear filters|ফিল্টার মুছুন
+Communication|যোগাযোগ
+Companies|কোম্পানি
+Company|কোম্পানি
+Company Description|কোম্পানির বিবরণ
+Company Details|কোম্পানির তথ্য
+Company Email|কোম্পানির ইমেইল
+Company Logo|কোম্পানির লোগো
+Company Name|কোম্পানির নাম
+Company Profile|কোম্পানি প্রোফাইল
+Company verification|কোম্পানি যাচাই
+Completed|সম্পন্ন
+Completed Rentals|সম্পন্ন ভাড়া
+Completed rental days × 8 assumed hours|সম্পন্ন ভাড়া দিন × ধরে নেওয়া ৮ ঘণ্টা
+Condition|অবস্থা
+Confirmed|নিশ্চিত
+Contact|যোগাযোগ
+Contact Person|যোগাযোগের ব্যক্তি
+Contact email|যোগাযোগ ইমেইল
+Contact verified|যোগাযোগ যাচাইকৃত
+Contact not verified|যোগাযোগ যাচাই হয়নি
+Continue|এগিয়ে যান
+Cost|খরচ
+Cost (BDT)|খরচ (টাকা)
+Create account|অ্যাকাউন্ট তৈরি করুন
+Cumilla|কুমিল্লা
+Current Machine Condition|মেশিনের বর্তমান অবস্থা
+DEMO MAP: sample factories at approximate district positions. No live GPS data.|ডেমো ম্যাপ: নমুনা কারখানা আনুমানিক জেলা অবস্থানে। কোনো লাইভ জিপিএস তথ্য নেই।
+DEMO PAYMENT — No real money will be charged.|ডেমো পেমেন্ট — কোনো আসল টাকা কাটা হবে না।
+Daily rate (BDT)|দৈনিক ভাড়া (টাকা)
+Damage Responsibility|ক্ষতির দায়িত্ব
+Dashboard|ড্যাশবোর্ড
+Date|তারিখ
+Dates|তারিখ
+Demo accounts|ডেমো অ্যাকাউন্ট
+Demo contact address (not a live mailbox):|ডেমো যোগাযোগ ঠিকানা (সচল মেইলবক্স নয়):
+Demo map|ডেমো ম্যাপ
+Demo payment recorded|ডেমো পেমেন্ট রেকর্ড হয়েছে
+Demo payments received in the period|এই সময়ে প্রাপ্ত ডেমো পেমেন্ট
+Demonstration marketplace: companies, listings and reviews are fictional sample data.|প্রদর্শনী মার্কেটপ্লেস: কোম্পানি, তালিকা ও রিভিউ কাল্পনিক নমুনা তথ্য।
+Description|বিবরণ
+Desired profit margin (%)|কাঙ্ক্ষিত মুনাফা (%)
+Details|বিস্তারিত
+Dhaka|ঢাকা
+Disputes|বিরোধ
+District|জেলা
+Division|বিভাগ
+Documents|নথি
+Download agreement PDF|চুক্তির পিডিএফ ডাউনলোড
+Download receipt|রসিদ ডাউনলোড
+Drying|শুকানো
+Due|বকেয়া
+Due after work|কাজ শেষে প্রদেয়
+Due now|এখন প্রদেয়
+Dyeing|ডাইং
+Earn from idle capacity|অলস সক্ষমতা থেকে আয়
+Earnings|আয়
+Economic Value Generated|সৃষ্ট অর্থনৈতিক মূল্য
+Edit|সম্পাদনা
+Electricity / operating cost per day (BDT)|দৈনিক বিদ্যুৎ / পরিচালন খরচ (টাকা)
+Email|ইমেইল
+Embroidery|এমব্রয়ডারি
+End Date|শেষ তারিখ
+Estimated Book Value|আনুমানিক বুক ভ্যালু
+Estimated Salvage Value (BDT)|আনুমানিক অবশিষ্ট মূল্য (টাকা)
+Evidence Upload|প্রমাণ আপলোড
+Excellent|চমৎকার
+Expected Useful Life (Years)|প্রত্যাশিত কার্যকাল (বছর)
+Expected rented days per year|বছরে প্রত্যাশিত ভাড়া দিন
+Explore|খুঁজুন
+Explore Machines|মেশিন দেখুন
+Extrusion|এক্সট্রুশন
+Fabric Cutting|কাপড় কাটা
+Faded rows are projections.|হালকা সারিগুলো ভবিষ্যৎ প্রক্ষেপণ।
+Fair|মোটামুটি
+Featured Machines|নির্বাচিত মেশিন
+Find matches|মিল খুঁজুন
+Fixed Rent|নির্দিষ্ট ভাড়া
+Food & Agro-processing|খাদ্য ও কৃষি প্রক্রিয়াকরণ
+Food Processing|খাদ্য প্রক্রিয়াকরণ
+Forgot Password|পাসওয়ার্ড ভুলে গেছেন
+Frequently Asked Questions|সাধারণ প্রশ্নোত্তর
+From|থেকে
+Full Address|পূর্ণ ঠিকানা
+Garments & Textile|গার্মেন্টস ও টেক্সটাইল
+Gazipur|গাজীপুর
+General Machinery|সাধারণ যন্ত্রপাতি
+Get Started|শুরু করুন
+Good|ভালো
+Grinding|গ্রাইন্ডিং
+Hackathon demonstration. Companies, listings, reviews and payments are sample data.|হ্যাকাথন প্রদর্শনী। কোম্পানি, তালিকা, রিভিউ ও পেমেন্ট নমুনা তথ্য।
+Hide|লুকান
+Highest Price|সর্বোচ্চ দাম
+Highest Rated|সর্বোচ্চ রেটিং
+Home|হোম
+Hourly rate (BDT)|ঘণ্টাপ্রতি ভাড়া (টাকা)
+Hours per day (hourly rate)|দৈনিক ঘণ্টা (ঘণ্টা হার)
+How It Works|যেভাবে কাজ করে
+How MAKRON Works|MAKRON যেভাবে কাজ করে
+How are fixed-rent payments split?|নির্দিষ্ট ভাড়ার পেমেন্ট কীভাবে ভাগ হয়?
+How does profit share work?|মুনাফা ভাগ কীভাবে কাজ করে?
+How it is measured|যেভাবে পরিমাপ করা হয়
+I want to rent a machine.|আমি মেশিন ভাড়া নিতে চাই।
+I want to rent out a machine.|আমি মেশিন ভাড়া দিতে চাই।
+Idle Capacity Utilized|ব্যবহৃত অলস সক্ষমতা
+Idle Hours|অলস ঘণ্টা
+Illustration, no photo yet|অলংকরণ, এখনো ছবি নেই
+Incorrect Machine Specifications|ভুল মেশিন স্পেসিফিকেশন
+Industrial Sewing|ইন্ডাস্ট্রিয়াল সেলাই
+Industries|শিল্পখাত
+Industry|শিল্পখাত
+Industry, Innovation and Infrastructure|শিল্প, উদ্ভাবন ও অবকাঠামো
+Injection Molding|ইনজেকশন মোল্ডিং
+Inspection Information|পরিদর্শন তথ্য
+Intended Usage|ব্যবহারের উদ্দেশ্য
+Is real money charged?|আসল টাকা কাটা হয় কি?
+Khulna|খুলনা
+Knitting|নিটিং
+Language|ভাষা
+Last Service|শেষ সার্ভিস
+Last Service Date|শেষ সার্ভিসের তারিখ
+Late Return|দেরিতে ফেরত
+Liquid Processing|লিকুইড প্রসেসিং
+List Your Machine|আপনার মেশিন তালিকাভুক্ত করুন
+List or search|তালিকা দিন বা খুঁজুন
+Listing|তালিকা
+Loading|লোড হচ্ছে
+Location|অবস্থান
+Log in to Request Rental|ভাড়ার অনুরোধ করতে লগইন করুন
+Login|লগইন
+Logout|লগআউট
+Lowest Price|সর্বনিম্ন দাম
+MAKRON is a shared manufacturing infrastructure platform that connects factories with unused machinery to businesses that need manufacturing equipment.|MAKRON একটি শেয়ার্ড উৎপাদন অবকাঠামো প্ল্যাটফর্ম, যা অব্যবহৃত মেশিনসম্পন্ন কারখানার সঙ্গে সরঞ্জাম প্রয়োজন এমন ব্যবসাকে যুক্ত করে।
+Machine|মেশিন
+Machine Age|মেশিনের বয়স
+Machine Category|মেশিন ক্যাটাগরি
+Machine Condition|মেশিনের অবস্থা
+Machine Damage|মেশিনের ক্ষতি
+Machine Depreciation|মেশিন অবচয়
+Machine Description|মেশিনের বিবরণ
+Machine Details|মেশিনের তথ্য
+Machine Function|মেশিনের কাজ
+Machine Identification|মেশিন শনাক্তকরণ
+Machine Listings|মেশিন তালিকা
+Machine Name|মেশিনের নাম
+Machine Not Available|মেশিন পাওয়া যায়নি
+Machine Photos|মেশিনের ছবি
+Machine Provider|মেশিন প্রদানকারী
+Machine Quality|মেশিনের মান
+Machine Renter|মেশিন ভাড়াটিয়া
+Machine Return Responsibility|মেশিন ফেরতের দায়িত্ব
+Machine Specifications|মেশিনের স্পেসিফিকেশন
+Machine Type|মেশিনের ধরন
+Machine handed over|মেশিন হস্তান্তর হয়েছে
+Maintenance|রক্ষণাবেক্ষণ
+Maintenance Costs|রক্ষণাবেক্ষণ খরচ
+Maintenance Expenses|রক্ষণাবেক্ষণ ব্যয়
+Maintenance History|রক্ষণাবেক্ষণ ইতিহাস
+Maintenance Responsibility|রক্ষণাবেক্ষণের দায়িত্ব
+Manufacturing Year|উৎপাদন সাল
+Mark all as read|সব পঠিত করুন
+Mark work completed|কাজ সম্পন্ন করুন
+Matching|ম্যাচিং
+Maximum Rental Duration (days)|সর্বোচ্চ ভাড়া মেয়াদ (দিন)
+Maximum price per day (BDT)|দৈনিক সর্বোচ্চ দাম (টাকা)
+Measurement period|পরিমাপের সময়কাল
+Menu|মেনু
+Message|বার্তা
+Messages|বার্তাসমূহ
+Messages are saved and refresh every few seconds.|বার্তা সংরক্ষিত থাকে এবং কয়েক সেকেন্ড পরপর হালনাগাদ হয়।
+Metal Cutting|ধাতু কাটা
+Metal Processing|ধাতু প্রক্রিয়াকরণ
+Minimum Rental Duration (days)|সর্বনিম্ন ভাড়া মেয়াদ (দিন)
+Minimum capacity|সর্বনিম্ন ক্ষমতা
+Minimum price per day (BDT)|দৈনিক সর্বনিম্ন দাম (টাকা)
+Mixing|মিশ্রণ
+Model|মডেল
+Monthly Depreciation|মাসিক অবচয়
+Monthly Revenue|মাসিক আয়
+Monthly rate (BDT)|মাসিক ভাড়া (টাকা)
+My Machines|আমার মেশিন
+Mymensingh|ময়মনসিংহ
+Name|নাম
+Narayanganj|নারায়ণগঞ্জ
+Nearby Factory Finder|কাছের কারখানা খুঁজুন
+Nearest Location|নিকটতম অবস্থান
+Nearest uses approximate district centres, based on your company district.|নিকটতম হিসাব আপনার কোম্পানির জেলা অনুযায়ী আনুমানিক জেলা কেন্দ্র থেকে।
+Needs service|সার্ভিস প্রয়োজন
+Negotiation|দরকষাকষি
+New here?|নতুন?
+New listings need admin approval|নতুন তালিকায় প্রশাসকের অনুমোদন লাগবে
+New rental request received|নতুন ভাড়ার অনুরোধ এসেছে
+Next month|পরের মাস
+No|না
+No disputes or complaints|কোনো বিরোধ বা অভিযোগ নেই
+No documents uploaded|কোনো নথি আপলোড হয়নি
+No messages yet|এখনো কোনো বার্তা নেই
+No reviews yet|এখনো কোনো রিভিউ নেই
+No saved machines yet|কোনো সংরক্ষিত মেশিন নেই
+No. This demonstration records demo payments only.|না। এই প্রদর্শনী শুধু ডেমো পেমেন্ট রেকর্ড করে।
+Nothing here yet|এখনো কিছু নেই
+Notifications|নোটিফিকেশন
+Off-site|অফ-সাইট
+Off-site (renter's factory)|অফ-সাইট (ভাড়াটিয়ার কারখানা)
+On-site|অন-সাইট
+On-site (provider's factory)|অন-সাইট (প্রদানকারীর কারখানা)
+On-site / Off-site|অন-সাইট / অফ-সাইট
+On-site or Off-site|অন-সাইট বা অফ-সাইট
+On-site or off-site|অন-সাইট বা অফ-সাইট
+On-site: 40% advance, 60% after work. Off-site: 100% of the rental charge before collection.|অন-সাইট: ৪০% অগ্রিম, কাজ শেষে ৬০%। অফ-সাইট: সংগ্রহের আগে ভাড়ার ১০০%।
+Open|খুলুন
+Open requests|খোলা অনুরোধ
+Operating Requirements|পরিচালনার শর্ত
+Operator Availability|অপারেটর প্রাপ্যতা
+Operator Responsibility|অপারেটরের দায়িত্ব
+Operator cost per day (BDT)|দৈনিক অপারেটর খরচ (টাকা)
+Order timeline|অর্ডার টাইমলাইন
+Original Purchase Price|মূল ক্রয়মূল্য
+Original Purchase Price (BDT)|মূল ক্রয়মূল্য (টাকা)
+Other|অন্যান্য
+Overview|সারসংক্ষেপ
+Packaging|প্যাকেজিং
+Paid|পরিশোধিত
+Paid (demo)|পরিশোধিত (ডেমো)
+Paper Cutting|কাগজ কাটা
+Paper Production|কাগজ উৎপাদন
+Paper Rolling|কাগজ রোলিং
+Password|পাসওয়ার্ড
+password|পাসওয়ার্ড
+Pay (demo)|পরিশোধ (ডেমো)
+Pay for the time you need instead of buying costly equipment.|দামি যন্ত্র না কিনে যতটুকু সময় প্রয়োজন ততটুকুর ভাড়া দিন।
+Payment Date|পেমেন্টের তারিখ
+Payment Issues|পেমেন্ট সমস্যা
+Payment Method|পেমেন্ট পদ্ধতি
+Payment Pending|পেমেন্ট বাকি
+Payments|পেমেন্ট
+Pending|অপেক্ষমাণ
+Personal use|নিজস্ব ব্যবহার
+Pharmaceuticals|ওষুধ শিল্প
+Phone Number|ফোন নম্বর
+Plastics|প্লাস্টিক
+Platform Analytics|প্ল্যাটফর্ম বিশ্লেষণ
+Platform Settings|প্ল্যাটফর্ম সেটিংস
+Platform Statistics|প্ল্যাটফর্ম পরিসংখ্যান
+Popular Industries|জনপ্রিয় শিল্পখাত
+Power Consumption|বিদ্যুৎ খরচ
+Preferred Location|পছন্দের অবস্থান
+Preferred Start Date|পছন্দের শুরুর তারিখ
+Preview|প্রিভিউ
+Previous month|আগের মাস
+Printing|প্রিন্টিং
+Produce and review|উৎপাদন ও রিভিউ
+Product Category|পণ্যের ক্যাটাগরি
+Product Specifications|পণ্যের স্পেসিফিকেশন
+Product and Production Requirements|পণ্য ও উৎপাদন চাহিদা
+Production Capacity|উৎপাদন ক্ষমতা
+Production Needs|উৎপাদন চাহিদা
+Production Quantity|উৎপাদনের পরিমাণ
+Profile Settings|প্রোফাইল সেটিংস
+Profit Calculation Method|মুনাফা হিসাবের পদ্ধতি
+Profit Share|মুনাফা ভাগ
+Profit share|মুনাফা ভাগ
+Profit share has its own agreed payment terms.|মুনাফা ভাগের নিজস্ব সম্মত পেমেন্ট শর্ত আছে।
+Provider|প্রদানকারী
+Provider Profile|প্রদানকারী প্রোফাইল
+Provider Reliability|প্রদানকারীর নির্ভরযোগ্যতা
+Provider acceptance|প্রদানকারীর সম্মতি
+Provider accepted|প্রদানকারী সম্মত
+Providers|প্রদানকারীগণ
+Providers list idle machines. Renters search by industry, place, price and dates.|প্রদানকারীরা অলস মেশিন তালিকাভুক্ত করেন। ভাড়াটিয়ারা খাত, স্থান, দাম ও তারিখ দিয়ে খোঁজেন।
+Published|প্রকাশিত
+Publish|প্রকাশ করুন
+Pulp & Paper|পাল্প ও কাগজ
+Purchase Date|ক্রয়ের তারিখ
+Put idle machines to work|অলস মেশিন কাজে লাগান
+Rajshahi|রাজশাহী
+Rangpur|রংপুর
+Rate type|হারের ধরন
+Rating|রেটিং
+Read|পঠিত
+Reason|কারণ
+Recent requests|সাম্প্রতিক অনুরোধ
+Recently Added|সম্প্রতি যোগ হওয়া
+Reference|রেফারেন্স
+Registered Factories|নিবন্ধিত কারখানা
+Registration / Licence|নিবন্ধন / লাইসেন্স
+Reject|প্রত্যাখ্যান
+Remaining Amount|অবশিষ্ট পরিমাণ
+Remaining Useful Life|অবশিষ্ট কার্যকাল
+Remove|সরান
+Rental Agreement|ভাড়া চুক্তি
+Rental Charge|ভাড়া চার্জ
+Rental Conditions|ভাড়ার শর্ত
+Rental Duration|ভাড়ার মেয়াদ
+Rental Earnings|ভাড়া আয়
+Rental Price|ভাড়ার দাম
+Rental Price Suggestion|ভাড়ার দামের পরামর্শ
+Rental Requests|ভাড়ার অনুরোধ
+Rented Machines|ভাড়ায় থাকা মেশিন
+Renter|ভাড়াটিয়া
+Renter acceptance|ভাড়াটিয়ার সম্মতি
+Renter accepted|ভাড়াটিয়া সম্মত
+Renters|ভাড়াটিয়াগণ
+Renters with at least one completed rental|অন্তত একটি সম্পন্ন ভাড়া আছে এমন ভাড়াটিয়া
+Report a dispute|বিরোধ জানান
+Reporting Requirements|রিপোর্টিং শর্ত
+Request|অনুরোধ
+Request Rental|ভাড়ার অনুরোধ করুন
+Request and negotiate|অনুরোধ ও দরকষাকষি
+Request cancellation|বাতিলের অনুরোধ
+Request not found|অনুরোধ পাওয়া যায়নি
+Request sent|অনুরোধ পাঠানো হয়েছে
+Requests|অনুরোধ
+Required Industry|প্রয়োজনীয় শিল্পখাত
+Required Machine|প্রয়োজনীয় মেশিন
+Required Production Capacity|প্রয়োজনীয় উৎপাদন ক্ষমতা
+Required Rental Duration|প্রয়োজনীয় ভাড়া মেয়াদ
+Responsibilities, payment terms and versions are recorded.|দায়িত্ব, পেমেন্ট শর্ত ও সংস্করণ রেকর্ড থাকে।
+Return Conditions|ফেরতের শর্ত
+Review|পর্যালোচনা
+Reviews|রিভিউ
+Reviews and Ratings|রিভিউ ও রেটিং
+Role|ভূমিকা
+Rolling Machines|রোলিং মেশিন
+SDG 9 Impact|এসডিজি ৯ প্রভাব
+SDG 9 Impact Dashboard|এসডিজি ৯ প্রভাব ড্যাশবোর্ড
+Safety Certification|নিরাপত্তা সনদ
+Sample company|নমুনা কোম্পানি
+Save|সংরক্ষণ
+Saved|সংরক্ষিত হয়েছে
+Save changes|পরিবর্তন সংরক্ষণ
+Saved Machines|সংরক্ষিত মেশিন
+Scheduled|নির্ধারিত
+Search|অনুসন্ধান
+Search city, district or division|শহর, জেলা বা বিভাগ খুঁজুন
+See the impact dashboard|প্রভাব ড্যাশবোর্ড দেখুন
+Select|বাছাই করুন
+Select Industry|শিল্পখাত বাছুন
+Select a circle to see machines in that district.|জেলার মেশিন দেখতে বৃত্ত বাছুন।
+Selected Machine|নির্বাচিত মেশিন
+Send|পাঠান
+Send a request, agree on price and dates, and clarify details in messages.|অনুরোধ পাঠান, দাম ও তারিখে সম্মত হোন এবং বার্তায় বিস্তারিত জেনে নিন।
+Shared Machine Hours|শেয়ার্ড মেশিন ঘণ্টা
+Shared Machines|শেয়ার্ড মেশিন
+Sharing existing machinery gives smaller businesses access to manufacturing infrastructure and puts idle capacity to productive use.|বিদ্যমান মেশিন ভাগাভাগি ছোট ব্যবসাকে উৎপাদন অবকাঠামোর সুযোগ দেয় এবং অলস সক্ষমতা কাজে লাগায়।
+Single Needle Lockstitch Set (10 units)|Single Needle Lockstitch Set (10 units)
+Smart Machine Matching|স্মার্ট মেশিন ম্যাচিং
+Sort by|সাজান
+Sorting|বাছাই
+Start Date|শুরুর তারিখ
+Status|অবস্থা
+Steel & Re-rolling (Rod)|স্টিল ও রি-রোলিং (রড)
+Straight-line accounting book value. It is not the market value or a guaranteed resale price.|সরলরৈখিক হিসাবভিত্তিক বুক ভ্যালু। এটি বাজারমূল্য বা নিশ্চিত পুনর্বিক্রয় মূল্য নয়।
+Subcategory|উপ-ক্যাটাগরি
+Submit dispute|বিরোধ জমা দিন
+Sum of charges on completed rentals|সম্পন্ন ভাড়ার মোট চার্জ
+Suspend|স্থগিত
+Suspended|স্থগিত
+Restore|পুনর্বহাল
+Sylhet|সিলেট
+Tablet Processing|ট্যাবলেট প্রসেসিং
+Testimonials|মতামত
+The other party accepted the agreement|অপর পক্ষ চুক্তি গ্রহণ করেছে
+The percentage, calculation method, payment date, advance and reporting are agreed first. The 40% and 100% rules do not apply.|শতাংশ, হিসাব পদ্ধতি, পেমেন্ট তারিখ, অগ্রিম ও রিপোর্টিং আগে ঠিক হয়। ৪০% ও ১০০% নিয়ম প্রযোজ্য নয়।
+The renter pays the rental charge to use a provider's machine.|প্রদানকারীর মেশিন ব্যবহারের ভাড়া দেন ভাড়াটিয়া।
+Theme|থিম
+Timeliness|সময়ানুবর্তিতা
+To|পর্যন্ত
+Total Registered Machines|মোট নিবন্ধিত মেশিন
+Total budget (BDT)|মোট বাজেট (টাকা)
+Total earnings (demo)|মোট আয় (ডেমো)
+Total paid (demo)|মোট পরিশোধ (ডেমো)
+Trade License Number|ট্রেড লাইসেন্স নম্বর
+Transportation Responsibility|পরিবহনের দায়িত্ব
+Transportation Terms|পরিবহন শর্ত
+Try again|আবার চেষ্টা করুন
+Turn unused machine hours into rental income.|অব্যবহৃত মেশিন ঘণ্টাকে ভাড়া আয়ে রূপ দিন।
+Type|ধরন
+Units|একক
+Unread|অপঠিত
+Unverified|অযাচাইকৃত
+Update asset information|সম্পদের তথ্য হালনাগাদ
+Usage|ব্যবহার
+Usage Location|ব্যবহারের স্থান
+Usage option|ব্যবহারের বিকল্প
+Use the machine, complete the rental and review each other.|মেশিন ব্যবহার করুন, ভাড়া সম্পন্ন করুন ও পরস্পরকে রিভিউ দিন।
+Users|ব্যবহারকারী
+Utilization Rate|ব্যবহার হার
+Utilization by machine (%)|মেশিনভিত্তিক ব্যবহার (%)
+Verification Documents|যাচাইকরণ নথি
+Verification Status|যাচাই অবস্থা
+Verified|যাচাইকৃত
+Verified Companies|যাচাইকৃত কোম্পানি
+Verified Factory Partners|যাচাইকৃত কারখানা অংশীদার
+Verify|যাচাই করুন
+Version|সংস্করণ
+Visibility|দৃশ্যমানতা
+What product do you manufacture?|আপনি কী পণ্য তৈরি করেন?
+Who pays on MAKRON?|MAKRON-এ কে পেমেন্ট করেন?
+Why Choose MAKRON|কেন MAKRON
+Work finished|কাজ শেষ
+Written by|লিখেছেন
+Yes|হ্যাঁ
+You|আপনি
+You received a review|আপনি একটি রিভিউ পেয়েছেন
+active|সক্রিয়
+admin|প্রশাসক
+advance|অগ্রিম
+approved|অনুমোদিত
+rejected|প্রত্যাখ্যাত
+blocked|ব্লকড
+daily|দৈনিক
+day|দিন
+days|দিন
+en-GB|bn-BD
+free|খালি
+full|পূর্ণ
+hourly|ঘণ্টাভিত্তিক
+hour|ঘণ্টা
+month|মাস
+maintenance|রক্ষণাবেক্ষণ
+monthly|মাসিক
+months|মাস
+pending|অপেক্ষমাণ
+provider|প্রদানকারী
+remaining|অবশিষ্ট
+profit_share|মুনাফার অংশ
+agreed|সম্মত থোক
+renter|ভাড়াটিয়া
+reserved|সংরক্ষিত
+years|বছর
+☆ Save|☆ সংরক্ষণ
+★ Saved|★ সংরক্ষিত
+Edit listing|তালিকা সম্পাদনা
+Edit listing price|তালিকার দাম সম্পাদনা
+Only machine renters can send rental requests.|শুধু ভাড়াটিয়ারা অনুরোধ পাঠাতে পারেন।
+Rental request sent|ভাড়ার অনুরোধ পাঠানো হয়েছে
+No machines match your search|কোনো মেশিন মেলেনি
+Machine type matches|মেশিনের ধরন মিলেছে
+Different machine type|ভিন্ন ধরনের মেশিন
+Industry matches|শিল্পখাত মিলেছে
+Different industry|ভিন্ন শিল্পখাত
+Meets your capacity requirement|আপনার ক্ষমতা চাহিদা পূরণ করে
+Capacity below requirement|ক্ষমতা চাহিদার কম
+In your preferred location|পছন্দের অবস্থানে
+Outside preferred location|পছন্দের অবস্থানের বাইরে
+Within your budget|বাজেটের মধ্যে
+Above budget or profit share|বাজেটের বেশি বা মুনাফা ভাগ
+Available on your dates|আপনার তারিখে প্রাপ্য
+Booked or blocked on your dates|আপনার তারিখে বুকড বা ব্লকড
+Rated by past renters|আগের ভাড়াটিয়াদের রেটিং আছে
+Password Reset|পাসওয়ার্ড রিসেট
+Send reset link|রিসেট লিংক পাঠান
+If the account exists, reset instructions were issued|অ্যাকাউন্ট থাকলে রিসেট নির্দেশনা দেওয়া হয়েছে
+DEMO: no email is sent. Set the new password here.|ডেমো: কোনো ইমেইল যায় না। এখানেই নতুন পাসওয়ার্ড দিন।
+Set new password|নতুন পাসওয়ার্ড দিন
+Password updated|পাসওয়ার্ড হালনাগাদ হয়েছে
+New password (8+ characters)|নতুন পাসওয়ার্ড (৮+ অক্ষর)
+Back to login|লগইনে ফিরুন
+Login email|লগইন ইমেইল
+Password (8+ characters)|পাসওয়ার্ড (৮+ অক্ষর)
+After creating your account you will add your first machine.|অ্যাকাউন্ট তৈরির পর প্রথম মেশিন যোগ করবেন।
+Back|পেছনে
+Account created|অ্যাকাউন্ট তৈরি হয়েছে
+Please wait|অপেক্ষা করুন
+Page not found|পাতা পাওয়া যায়নি
+You do not have access to this page|এই পাতায় আপনার প্রবেশাধিকার নেই
+No rental requests yet|এখনো কোনো ভাড়ার অনুরোধ নেই
+You have not listed a machine yet|আপনি এখনো মেশিন তালিকাভুক্ত করেননি
+Review and Publish|পর্যালোচনা ও প্রকাশ
+Open on all dates after publishing, except dates you block under My Machines.|প্রকাশের পর সব তারিখে খোলা, ‘আমার মেশিন’-এ ব্লক করা তারিখ ছাড়া।
+Provider percentage (%)|প্রদানকারীর শতাংশ (%)
+Payment Date terms|পেমেন্ট তারিখের শর্ত
+Advance, if agreed (BDT)|অগ্রিম, সম্মত হলে (টাকা)
+Photos uploaded|ছবি আপলোড হয়েছে
+Submitted. An administrator must approve it before it appears in the marketplace|জমা হয়েছে। মার্কেটপ্লেসে দেখাতে প্রশাসকের অনুমোদন লাগবে
+No data for this period|এই সময়ের কোনো তথ্য নেই
+No payments yet. They appear after both parties accept an agreement.|এখনো পেমেন্ট নেই। উভয় পক্ষ চুক্তি গ্রহণের পর দেখা যাবে।
+Method|পদ্ধতি
+Demo bKash|ডেমো বিকাশ
+Demo Nagad|ডেমো নগদ
+Demo Bank Transfer|ডেমো ব্যাংক ট্রান্সফার
+Demo Card|ডেমো কার্ড
+Record demo payment|ডেমো পেমেন্ট রেকর্ড করুন
+Close|বন্ধ
+No notifications yet|কোনো নোটিফিকেশন নেই
+Email / Phone Verification|ইমেইল / ফোন যাচাই
+DEMO: no email or SMS is sent. The code is shown on screen.|ডেমো: কোনো ইমেইল বা এসএমএস যায় না। কোড পর্দায় দেখানো হয়।
+Get code|কোড নিন
+Verification code|যাচাই কোড
+File uploaded|ফাইল আপলোড হয়েছে
+Submit for verification|যাচাইয়ের জন্য জমা দিন
+Sent for verification|যাচাইয়ের জন্য পাঠানো হয়েছে
+No agreements yet|এখনো কোনো চুক্তি নেই
+Updated|হালনাগাদ হয়েছে
+Proposed changes|প্রস্তাবিত পরিবর্তন
+Accept proposal|প্রস্তাব গ্রহণ
+Reject proposal|প্রস্তাব প্রত্যাখ্যান
+Waiting for the renter|ভাড়াটিয়ার অপেক্ষায়
+Respond to request|অনুরোধের উত্তর দিন
+Mark Under Review|পর্যালোচনাধীন করুন
+Accept Request|অনুরোধ গ্রহণ
+Reject Request|অনুরোধ প্রত্যাখ্যান
+Propose different price or dates|ভিন্ন দাম বা তারিখ প্রস্তাব করুন
+Total rental charge (BDT)|মোট ভাড়া (টাকা)
+Note|নোট
+Send proposal|প্রস্তাব পাঠান
+Request Clarification|ব্যাখ্যা চান
+Question|প্রশ্ন
+You accepted. Waiting for the other party.|আপনি গ্রহণ করেছেন। অপর পক্ষের অপেক্ষায়।
+Revise terms (creates a new version)|শর্ত সংশোধন (নতুন সংস্করণ হবে)
+Create new version|নতুন সংস্করণ তৈরি
+Provider percentage|প্রদানকারীর শতাংশ
+Start rental|ভাড়া শুরু করুন
+Hand over the machine only after the full rental charge is paid.|পূর্ণ ভাড়া পরিশোধের পরই মেশিন হস্তান্তর করুন।
+Start after the required advance is paid.|প্রয়োজনীয় অগ্রিম পরিশোধের পর শুরু করুন।
+The demo allows starting before the start date.|ডেমোতে শুরুর তারিখের আগেও শুরু করা যায়।
+Profit report|মুনাফা রিপোর্ট
+Reported profit|রিপোর্টকৃত মুনাফা
+Confirm report and calculate share|রিপোর্ট নিশ্চিত করে অংশ হিসাব করুন
+Profit under the agreed method (BDT)|সম্মত পদ্ধতিতে মুনাফা (টাকা)
+Submit report|রিপোর্ট জমা দিন
+Rate this rental|এই ভাড়ার রেটিং দিন
+Overall rating (1–5)|সামগ্রিক রেটিং (১–৫)
+Care of machine|মেশিনের যত্ন
+Renter Reliability|ভাড়াটিয়ার নির্ভরযোগ্যতা
+Written Review|লিখিত রিভিউ
+Submit review|রিভিউ জমা দিন
+Disputes and cancellations|বিরোধ ও বাতিল
+Resolution|সমাধান
+Refund Status|রিফান্ড অবস্থা
+Evidence|প্রমাণ
+View|দেখুন
+Cancellation Request|বাতিলের অনুরোধ
+Under Review|পর্যালোচনাধীন
+Rejected|প্রত্যাখ্যাত
+Cancelled|বাতিল
+Void|অকার্যকর
+Resolved|নিষ্পন্ন
+Not decided|সিদ্ধান্ত হয়নি
+No refund|রিফান্ড নেই
+Refund pending|রিফান্ড অপেক্ষমাণ
+Refunded (demo)|রিফান্ড হয়েছে (ডেমো)
+Request accepted. Please review and accept the agreement|অনুরোধ গৃহীত। চুক্তি দেখে গ্রহণ করুন
+Payment is now due|এখন পেমেন্ট প্রদেয়
+New message|নতুন বার্তা
+The provider asked for clarification|প্রদানকারী ব্যাখ্যা চেয়েছেন
+Clarification requested|ব্যাখ্যা চাওয়া হয়েছে
+Your rental request was rejected|আপনার অনুরোধ প্রত্যাখ্যাত হয়েছে
+The provider proposed new terms|প্রদানকারী নতুন শর্ত প্রস্তাব করেছেন
+New terms proposed|নতুন শর্ত প্রস্তাবিত
+Renter accepted the proposal|ভাড়াটিয়া প্রস্তাব গ্রহণ করেছেন
+Renter rejected the proposal|ভাড়াটিয়া প্রস্তাব প্রত্যাখ্যান করেছেন
+The renter rejected your proposal|ভাড়াটিয়া আপনার প্রস্তাব প্রত্যাখ্যান করেছেন
+Agreement revised|চুক্তি সংশোধিত
+A new agreement version needs your acceptance|নতুন চুক্তি সংস্করণে আপনার সম্মতি প্রয়োজন
+Both parties accepted. No advance agreed|উভয় পক্ষ সম্মত। কোনো অগ্রিম নেই
+Rental is now active|ভাড়া এখন সক্রিয়
+Rental completed|ভাড়া সম্পন্ন
+A profit report needs your confirmation|মুনাফা রিপোর্টে আপনার নিশ্চিতকরণ প্রয়োজন
+Profit share payment is due|মুনাফার অংশ প্রদেয়
+A rental was cancelled|একটি ভাড়া বাতিল হয়েছে
+Cancelled by administrator|প্রশাসক বাতিল করেছেন
+A dispute or cancellation request was opened|বিরোধ বা বাতিলের অনুরোধ খোলা হয়েছে
+A dispute needs review|একটি বিরোধ পর্যালোচনা প্রয়োজন
+A dispute was updated|বিরোধ হালনাগাদ হয়েছে
+A company is waiting for verification|একটি কোম্পানি যাচাইয়ের অপেক্ষায়
+Your company verification status changed|আপনার কোম্পানির যাচাই অবস্থা বদলেছে
+Your machine listing status changed|আপনার মেশিন তালিকার অবস্থা বদলেছে
+Please log in|অনুগ্রহ করে লগইন করুন
+You do not have access to this action|এই কাজের অনুমতি আপনার নেই
+Incorrect email or password|ভুল ইমেইল বা পাসওয়ার্ড
+This account is suspended|এই অ্যাকাউন্ট স্থগিত
+Too many attempts. Try again in a few minutes|অনেকবার চেষ্টা হয়েছে। কিছুক্ষণ পরে আবার চেষ্টা করুন
+This email is already registered|এই ইমেইল আগে থেকেই নিবন্ধিত
+Enter a valid email|সঠিক ইমেইল দিন
+Password must be at least 8 characters|পাসওয়ার্ড অন্তত ৮ অক্ষরের হতে হবে
+Please fill in all required fields|সব আবশ্যক ঘর পূরণ করুন
+Enter a valid number|সঠিক সংখ্যা দিন
+Enter a valid date|সঠিক তারিখ দিন
+Invalid value|অকার্যকর মান
+Incorrect code|ভুল কোড
+Reset link is invalid or expired|রিসেট লিংক অকার্যকর বা মেয়াদোত্তীর্ণ
+Upload at least one verification document first|আগে অন্তত একটি যাচাই নথি আপলোড করুন
+Only PNG, JPG or PDF files are allowed (photos: PNG or JPG)|শুধু PNG, JPG বা PDF (ছবি: PNG বা JPG)
+File is larger than 5 MB|ফাইল ৫ এমবির বেশি
+Choose a file|ফাইল বাছুন
+File not found|ফাইল পাওয়া যায়নি
+Choose your role|আপনার ভূমিকা বাছুন
+Choose a valid industry|সঠিক শিল্পখাত বাছুন
+Minimum duration cannot exceed maximum duration|সর্বনিম্ন মেয়াদ সর্বোচ্চের বেশি হতে পারে না
+Purchase date cannot be in the future|ক্রয়ের তারিখ ভবিষ্যতে হতে পারে না
+Enter at least one rental rate|অন্তত একটি ভাড়ার হার দিন
+Provider percentage must be between 0 and 100|শতাংশ ০ থেকে ১০০ এর মধ্যে হতে হবে
+Check purchase price, salvage value and useful life|ক্রয়মূল্য, অবশিষ্ট মূল্য ও কার্যকাল যাচাই করুন
+End date must be on or after start date|শেষ তারিখ শুরুর তারিখের আগে হতে পারে না
+Expected rental days must be positive|প্রত্যাশিত ভাড়া দিন শূন্যের বেশি হতে হবে
+Rental charge must be positive|ভাড়া শূন্যের বেশি হতে হবে
+Machine not found|মেশিন পাওয়া যায়নি
+These dates already have a booking or block|এই তারিখে আগেই বুকিং বা ব্লক আছে
+Start date cannot be in the past|শুরুর তারিখ অতীতে হতে পারে না
+Rental duration must be between|ভাড়ার মেয়াদের সীমা
+This usage option is not offered for this machine|এই মেশিনে এই ব্যবহার বিকল্প নেই
+The machine is not available on these dates|এই তারিখে মেশিন প্রাপ্য নয়
+This rate is not offered|এই হার প্রযোজ্য নয়
+This action is not allowed at the current status|বর্তমান অবস্থায় এই কাজ করা যাবে না
+Waiting for the renter to answer your proposal|প্রস্তাবে ভাড়াটিয়ার উত্তরের অপেক্ষা
+There is no proposal to answer|উত্তর দেওয়ার মতো প্রস্তাব নেই
+The agreement changed. Reload and review the latest version|চুক্তি বদলেছে। পুনরায় লোড করে সর্বশেষ সংস্করণ দেখুন
+You already accepted this version|আপনি এই সংস্করণ আগেই গ্রহণ করেছেন
+Required payment is not complete|প্রয়োজনীয় পেমেন্ট সম্পন্ন হয়নি
+You already reviewed this rental|আপনি আগেই রিভিউ দিয়েছেন
+Ratings are from 1 to 5|রেটিং ১ থেকে ৫
+Both parties must accept the agreement before payment|পেমেন্টের আগে উভয় পক্ষকে চুক্তি গ্রহণ করতে হবে
+This payment is not due|এই পেমেন্ট এখন প্রদেয় নয়
+The remaining balance is due after the work is finished|বাকি অর্থ কাজ শেষে প্রদেয়
+Choose a valid date range|সঠিক তারিখসীমা বাছুন
+This category is used by a listing|এই ক্যাটাগরি একটি তালিকায় ব্যবহৃত
+Cannot reach the server|সার্ভারে সংযোগ হচ্ছে না
+Something went wrong|কিছু সমস্যা হয়েছে
+One-tap demo login|এক ট্যাপে ডেমো লগইন
+Administrator|প্রশাসক
+One-click demo: sample data, saved only in this browser. Do not enter real passwords or documents.|এক-ক্লিক ডেমো: নমুনা তথ্য, শুধু এই ব্রাউজারে সংরক্ষিত। আসল পাসওয়ার্ড বা নথি দেবেন না।
+Reset demo|ডেমো রিসেট
+Download was not completed|ডাউনলোড সম্পন্ন হয়নি
+The one-click demo accepts PDF files up to 1 MB|এক-ক্লিক ডেমোতে সর্বোচ্চ ১ এমবি পিডিএফ
+Machines|মেশিন
+How it works|যেভাবে কাজ করে
+Impact|প্রভাব
+Primary|প্রধান
+Get in touch|যোগাযোগ করুন
+Access the machines you need. Share the capacity you have. Now, what are we building?|প্রয়োজনের মেশিন ব্যবহার করুন। আপনার সক্ষমতা ভাগ করুন। বলুন, কী বানাচ্ছি?
+Explore machines|মেশিন দেখুন
+List your machine|মেশিন তালিকাভুক্ত করুন
+Find my match|আমার মিল খুঁজুন
+See how we operate|কীভাবে কাজ করি দেখুন
+Browse idle industrial machines by industry, location, price and dates.|শিল্পখাত, অবস্থান, দাম ও তারিখ দিয়ে অলস শিল্প মেশিন খুঁজুন।
+Own a machine with spare capacity? List it, set your terms and start earning.|অতিরিক্ত সক্ষমতার মেশিন আছে? তালিকাভুক্ত করুন, শর্ত দিন ও আয় শুরু করুন।
+Tell us your capacity, budget and dates. Clear rules rank the machines that fit.|ক্ষমতা, বাজেট ও তারিখ জানান। স্পষ্ট নিয়মে উপযুক্ত মেশিন সাজানো হবে।
+Request, negotiate, agree, then pay. Both parties accept the same agreement first.|অনুরোধ, দরকষাকষি, সম্মতি, তারপর পেমেন্ট। আগে উভয় পক্ষ একই চুক্তি গ্রহণ করে।
+Take me there|সেখানে নিয়ে চলুন
+Copied|কপি হয়েছে
+Reach us (demo)|যোগাযোগ (ডেমো)
+Scroll|স্ক্রল করুন
+Shared manufacturing infrastructure|শেয়ার্ড উৎপাদন অবকাঠামো
+Idle machines in one factory can power production in another|এক কারখানার অলস মেশিন চালাতে পারে অন্যের উৎপাদন
+For machine providers|মেশিন প্রদানকারীদের জন্য
+Turn spare capacity into income|অতিরিক্ত সক্ষমতাকে আয়ে রূপ দিন
+List a machine, set hourly, daily or monthly rent or a profit share, and keep control of your calendar.|মেশিন তালিকাভুক্ত করুন, ঘণ্টা, দিন বা মাসিক ভাড়া কিংবা মুনাফা ভাগ ঠিক করুন, ক্যালেন্ডার নিজের নিয়ন্ত্রণে রাখুন।
+For machine renters|মেশিন ভাড়াটিয়াদের জন্য
+Produce without buying the machine|মেশিন না কিনেই উৎপাদন করুন
+Search verified providers, compare terms and pay only the agreed rental charge.|যাচাইকৃত প্রদানকারী খুঁজুন, শর্ত তুলনা করুন, শুধু সম্মত ভাড়া দিন।
+Provider asset tools|প্রদানকারীর সম্পদ টুল
+Know what your machine is worth on paper|হিসাবের খাতায় আপনার মেশিনের মূল্য জানুন
+Straight-line depreciation, maintenance history and an optional rental price estimate. Book value is not market value.|সরলরৈখিক অবচয়, রক্ষণাবেক্ষণ ইতিহাস ও ঐচ্ছিক ভাড়া অনুমান। বুক ভ্যালু বাজারমূল্য নয়।
+Find the machine your next order needs|পরের অর্ডারের জন্য প্রয়োজনীয় মেশিন খুঁজুন
+Capacity across every industry|প্রতিটি শিল্পখাতে সক্ষমতা
+From request to finished production|অনুরোধ থেকে সম্পন্ন উৎপাদন
+Let's talk production|চলুন উৎপাদন নিয়ে কথা বলি
+Precise requirements, clear matches|নির্দিষ্ট চাহিদা, স্পষ্ট মিল
+Capacity closer to you|আপনার কাছেই সক্ষমতা
+More output from machines that already exist|বিদ্যমান মেশিন থেকেই বেশি উৎপাদন
+Welcome back|আবার স্বাগতম
+Join the shared factory network|শেয়ার্ড কারখানা নেটওয়ার্কে যোগ দিন
+A verification document was reviewed|একটি যাচাইকরণ নথি পর্যালোচনা করা হয়েছে
+AI|এআই
+AI-assisted understanding|এআই-সহায়তায় বোঝা
+About you|আপনার সম্পর্কে
+Accept|গ্রহণ করুন
+Accept each required document before approving|অনুমোদনের আগে প্রতিটি আবশ্যক নথি গ্রহণ করুন
+Address proof|ঠিকানার প্রমাণ
+All companies|সব কোম্পানি
+All reviews|সব রিভিউ
+An AI service is configured to read visitor questions. Recommendations still come only from listed machines.|দর্শকের প্রশ্ন বোঝার জন্য একটি এআই সেবা যুক্ত আছে। সুপারিশ তবুও কেবল তালিকাভুক্ত মেশিন থেকে আসে।
+An administrator changed the visibility of your review|প্রশাসক আপনার রিভিউয়ের দৃশ্যমানতা পরিবর্তন করেছেন
+An administrator hid this review, so it cannot be changed|প্রশাসক এই রিভিউ লুকিয়েছেন, তাই এটি বদলানো যাবে না
+An administrator is reviewing your information.|প্রশাসক আপনার তথ্য পর্যালোচনা করছেন।
+Approve and verify|অনুমোদন ও যাচাই করুন
+Asked a follow-up|আরও তথ্য চাওয়া হয়েছে
+Authorised person ID|অনুমোদিত ব্যক্তির পরিচয়পত্র
+CAAB Number|সিএএবি নম্বর
+CAAB applicability|সিএএবি প্রযোজ্যতা
+CAAB certificate|সিএএবি সনদ
+CAAB means Civil Aviation Authority of Bangladesh. Choose Yes only if the law requires your company or activity to hold a CAAB number, for example aviation-related work. If unsure, ask your legal adviser.|সিএএবি অর্থ বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ। আইন অনুযায়ী আপনার কোম্পানি বা কাজের জন্য সিএএবি নম্বর আবশ্যক হলেই কেবল হ্যাঁ বেছে নিন, যেমন বিমান চলাচল সংশ্লিষ্ট কাজ। নিশ্চিত না হলে আইন উপদেষ্টার পরামর্শ নিন।
+CAAB number matches the CAAB certificate|সিএএবি নম্বর সনদের সাথে মেলে
+Cancel|বাতিল
+Chat Assistant|চ্যাট সহকারী
+Checks are manual. MAKRON is not connected to any government registry.|যাচাই হাতে করা হয়। মাকরন কোনো সরকারি রেজিস্ট্রির সাথে যুক্ত নয়।
+Choose file|ফাইল বেছে নিন
+Company Address|কোম্পানির ঠিকানা
+Company Registration Number|কোম্পানি নিবন্ধন নম্বর
+Company Verification|কোম্পানি যাচাইকরণ
+Company address is confirmed|কোম্পানির ঠিকানা নিশ্চিত
+Company identity matches the documents|কোম্পানির পরিচয় নথির সাথে মেলে
+Company registration certificate|কোম্পানি নিবন্ধন সনদ
+Confirm every item on the checklist before approving|অনুমোদনের আগে চেকলিস্টের প্রতিটি বিষয় নিশ্চিত করুন
+Construction|নির্মাণ
+Contact person and details are plausible|যোগাযোগকারী ও তথ্য বিশ্বাসযোগ্য
+Correct the problem, upload new documents and submit again.|সমস্যা ঠিক করে নতুন নথি আপলোড করে আবার জমা দিন।
+Declared not applicable|প্রযোজ্য নয় বলে ঘোষিত
+Delete review|রিভিউ মুছুন
+Delete this review?|এই রিভিউ মুছবেন?
+Describe your need|আপনার প্রয়োজন লিখুন
+Document|নথি
+Document type|নথির ধরন
+Does a CAAB number legally apply to your company or activity?|আপনার কোম্পানি বা কাজে কি আইনত সিএএবি নম্বর প্রযোজ্য?
+Edit review|রিভিউ সম্পাদনা
+Engine|ইঞ্জিন
+Enter a valid CAAB number|সঠিক সিএএবি নম্বর দিন
+Enter a valid company email|সঠিক কোম্পানি ইমেইল দিন
+Enter a valid company registration number|সঠিক কোম্পানি নিবন্ধন নম্বর দিন
+Enter a valid phone number (7 to 15 digits)|সঠিক ফোন নম্বর দিন (৭ থেকে ১৫ সংখ্যা)
+File|ফাইল
+Give a reason for hiding the review|রিভিউ লুকানোর কারণ দিন
+Give a reason so the company can correct it|কোম্পানি যাতে সংশোধন করতে পারে সেজন্য কারণ দিন
+Go to verification|যাচাইকরণে যান
+Hidden by an administrator|প্রশাসক লুকিয়েছেন
+Hidden|লুকানো
+I need equipment for food processing|খাদ্য প্রক্রিয়াজাতকরণের সরঞ্জাম দরকার
+I need machinery for construction work|নির্মাণ কাজের যন্ত্রপাতি দরকার
+I need machines for garment production|পোশাক উৎপাদনের মেশিন দরকার
+Identity details were changed by the company|কোম্পানি পরিচয় সংক্রান্ত তথ্য পরিবর্তন করেছে
+Information answer|তথ্যমূলক উত্তর
+Listings can be saved but are published only after your company is verified. Rental agreements also need verification.|তালিকা সংরক্ষণ করা যাবে, তবে কোম্পানি যাচাইয়ের পরেই প্রকাশ হবে। ভাড়া চুক্তির জন্যও যাচাই দরকার।
+Lowest Rated|সর্বনিম্ন রেটিং
+MAKRON assistant|মাকরন সহকারী
+Machines recommended|মেশিন সুপারিশ করা হয়েছে
+Most Recent|সাম্প্রতিকতম
+No account or network address is stored. Emails and long numbers are masked.|কোনো অ্যাকাউন্ট বা নেটওয়ার্ক ঠিকানা রাখা হয় না। ইমেইল ও দীর্ঘ সংখ্যা আড়াল করা হয়।
+No companies in this list|এই তালিকায় কোনো কোম্পানি নেই
+No questions yet|এখনও কোনো প্রশ্ন নেই
+No written feedback|লিখিত মতামত নেই
+No, it does not apply|না, প্রযোজ্য নয়
+Not declared|ঘোষণা করা হয়নি
+Not submitted|জমা দেওয়া হয়নি
+Not verified|যাচাইকৃত নয়
+Nothing suitable|উপযুক্ত কিছু নেই
+Only a pending request can be taken under review|কেবল অপেক্ষমাণ অনুরোধ পর্যালোচনায় নেওয়া যায়
+Only renters who completed a rental of this machine can review it.|এই মেশিনের ভাড়া সম্পন্ন করা ভাড়াগ্রহীতারাই কেবল রিভিউ দিতে পারেন।
+Outcomes|ফলাফল
+Questions are logged without your account to improve the service.|সেবা উন্নত করতে প্রশ্নগুলো অ্যাকাউন্ট ছাড়া সংরক্ষণ করা হয়।
+Questions asked|মোট প্রশ্ন
+Ratings by machine|মেশিনভিত্তিক রেটিং
+Reason for hiding this review|এই রিভিউ লুকানোর কারণ
+Reason for rejecting this document|এই নথি প্রত্যাখ্যানের কারণ
+Reason for rejection|প্রত্যাখ্যানের কারণ
+Reason for removing verification|যাচাই বাতিলের কারণ
+Recent questions|সাম্প্রতিক প্রশ্ন
+Registered Company Name|নিবন্ধিত কোম্পানির নাম
+Registration number matches the certificate|নিবন্ধন নম্বর সনদের সাথে মেলে
+Reject request|অনুরোধ প্রত্যাখ্যান
+Remove verification|যাচাই বাতিল
+Required documents|আবশ্যক নথি
+Results|ফলাফল সংখ্যা
+Review deleted|রিভিউ মোছা হয়েছে
+Review not found|রিভিউ পাওয়া যায়নি
+Review updated|রিভিউ হালনাগাদ হয়েছে
+Review your completed rental|সম্পন্ন ভাড়ার রিভিউ দিন
+Reviews for this rental|এই ভাড়ার রিভিউ
+Rule-based assistant, not AI|নিয়মভিত্তিক সহকারী, এআই নয়
+Rule-based assistant. No AI service is connected.|নিয়মভিত্তিক সহকারী। কোনো এআই সেবা যুক্ত নেই।
+Rules|নিয়ম
+Save as draft|খসড়া হিসেবে সংরক্ষণ
+Saved as a hidden draft. Publish it after your company is verified|লুকানো খসড়া হিসেবে সংরক্ষিত। কোম্পানি যাচাইয়ের পর প্রকাশ করুন
+Sector|খাত
+Sectors asked about|যেসব খাত নিয়ে প্রশ্ন
+Sort reviews|রিভিউ সাজান
+Start review|পর্যালোচনা শুরু
+Start the review before approving|অনুমোদনের আগে পর্যালোচনা শুরু করুন
+Start the review before deciding on documents|নথির সিদ্ধান্তের আগে পর্যালোচনা শুরু করুন
+Status history|অবস্থার ইতিহাস
+Submitted for verification|যাচাইয়ের জন্য জমা দেওয়া হয়েছে
+Submitted. Waiting for an administrator to start the review.|জমা হয়েছে। প্রশাসকের পর্যালোচনা শুরুর অপেক্ষা।
+Tell me what you want to produce or which machine you need. For example: I need machines for garment production.|আপনি কী উৎপাদন করতে চান বা কোন মেশিন দরকার তা বলুন। যেমন: পোশাক উৎপাদনের মেশিন দরকার।
+The other company is not verified yet, so the agreement cannot be completed|অন্য কোম্পানি এখনও যাচাইকৃত নয়, তাই চুক্তি সম্পন্ন করা যাবে না
+The other company is not verified yet, so the agreement cannot be completed.|অন্য কোম্পানি এখনও যাচাইকৃত নয়, তাই চুক্তি সম্পন্ন করা যাবে না।
+This company has no request to reject|প্রত্যাখ্যান করার মতো কোনো অনুরোধ নেই
+This listing is hidden. Publish it under My Machines.|এই তালিকা লুকানো আছে। আমার মেশিন থেকে প্রকাশ করুন।
+This registration number is already used by another company|এই নিবন্ধন নম্বর অন্য কোম্পানি ব্যবহার করছে
+Too many messages. Please wait a minute|অনেক বেশি বার্তা। এক মিনিট অপেক্ষা করুন
+Trade licence|ট্রেড লাইসেন্স
+Type a message|একটি বার্তা লিখুন
+Upload now or later. Verification starts when the required documents are submitted. Only you and administrators can open them.|এখন বা পরে আপলোড করুন। আবশ্যক নথি জমা দিলে যাচাই শুরু হয়। কেবল আপনি ও প্রশাসক এগুলো খুলতে পারবেন।
+Upload the required documents and submit them for review.|আবশ্যক নথি আপলোড করে পর্যালোচনার জন্য জমা দিন।
+Upload these documents before submitting|জমা দেওয়ার আগে এই নথিগুলো আপলোড করুন
+Verification checklist|যাচাই চেকলিস্ট
+Verification confirms who each company is before machines and agreements change hands.|মেশিন ও চুক্তি হস্তান্তরের আগে যাচাই প্রতিটি কোম্পানির পরিচয় নিশ্চিত করে।
+Verification in progress|যাচাই চলছে
+Verification was rejected|যাচাই প্রত্যাখ্যাত
+Verified company|যাচাইকৃত কোম্পানি
+View machine and reviews|মেশিন ও রিভিউ দেখুন
+Visible|দৃশ্যমান
+Waiting for a decision|সিদ্ধান্তের অপেক্ষায়
+Written by you|আপনার লেখা
+Yes, it applies|হ্যাঁ, প্রযোজ্য
+You can browse and send requests. Accepting a rental agreement needs a verified company.|আপনি ব্রাউজ ও অনুরোধ পাঠাতে পারবেন। ভাড়া চুক্তি গ্রহণ করতে যাচাইকৃত কোম্পানি দরকার।
+You cannot accept this agreement yet.|আপনি এখনও এই চুক্তি গ্রহণ করতে পারবেন না।
+Your company is already verified|আপনার কোম্পানি ইতিমধ্যে যাচাইকৃত
+Your company is not verified|আপনার কোম্পানি যাচাইকৃত নয়
+Your company is verified. Changing identity details removes the badge until it is reviewed again.|আপনার কোম্পানি যাচাইকৃত। পরিচয় সংক্রান্ত তথ্য বদলালে পুনরায় পর্যালোচনা পর্যন্ত ব্যাজ সরে যাবে।
+Your company must be verified before a listing can be published. Verification confirms who each company is before machines and agreements change hands.|তালিকা প্রকাশের আগে আপনার কোম্পানি যাচাইকৃত হতে হবে।
+Your company must be verified before you can accept a rental agreement. Verification confirms who each company is before machines and agreements change hands.|ভাড়া চুক্তি গ্রহণের আগে আপনার কোম্পানি যাচাইকৃত হতে হবে।
+Your message is sent to an AI service to understand it. Do not share personal details.|বোঝার জন্য আপনার বার্তা একটি এআই সেবায় পাঠানো হয়। ব্যক্তিগত তথ্য দেবেন না।
+Your verification request is already with the administrator|আপনার যাচাই অনুরোধ ইতিমধ্যে প্রশাসকের কাছে আছে
+review|রিভিউ
+reviews|রিভিউ
+edited|সম্পাদিত
+documents|টি নথি
+required|আবশ্যক
+required for verification|যাচাইয়ের জন্য আবশ্যক
+Confirm|নিশ্চিত করুন

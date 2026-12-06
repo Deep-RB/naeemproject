@@ -1,0 +1,1 @@
+{"name":"makron-web","private":true,"scripts":{"build":"sh build.sh"},"dependencies":{"react":"^19.2.0","react-dom":"^19.2.0"},"devDependencies":{"esbuild":"^0.28.0"}}
