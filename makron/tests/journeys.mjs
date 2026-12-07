@@ -1,5 +1,6 @@
 // End-to-end demonstration journeys A–F from the integration brief, run in a real browser
 // against the one-file build (MAKRON.html). Run with: npm run build && npm run e2e
+// Test another copy with: node tests/journeys.mjs ../site/index.html
 // Needs Playwright with Chromium (npm i -D playwright && npx playwright install chromium).
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
@@ -17,7 +18,9 @@ const problems = [];
 page.on("pageerror", e => problems.push("page error: " + e.message));
 page.on("console", m => { if (m.type() === "error" && !/net::|fonts\.g/.test(m.text())) problems.push("console: " + m.text()); });
 
-const url = pathToFileURL(join(root, "MAKRON.html")).href;
+// Optional argument: another copy of the app to test, as a file path or an http(s) address (for example ../site/index.html).
+const target = process.argv[2] || join(root, "MAKRON.html");
+const url = /^https?:/.test(target) ? target : pathToFileURL(target.startsWith("/") ? target : join(process.cwd(), target)).href;
 const open = async hash => { await page.evaluate(h => { location.hash = h; }, hash); await page.waitForTimeout(400); };
 const dialog = () => page.locator("[role=dialog]").last();
 const row = text => page.locator("tbody tr", { hasText: text }).first();

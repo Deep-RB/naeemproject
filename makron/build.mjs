@@ -1,11 +1,12 @@
 // Builds the MAKRON frontend prototype. Everything runs in the browser; there is no server.
 //
-//   node build.mjs           web/dist/ (static site) and MAKRON.html (one file, opens with a double-click)
+//   node build.mjs           web/dist/ (static site), MAKRON.html (one file, opens with a double-click)
+//                            and, in this repository, the same file as ../site/index.html
 //   node build.mjs --serve   rebuilds web/dist on every change and serves it at http://127.0.0.1:8000
 //
 // Set HERO_LITE to a smaller encode of the hero video to keep MAKRON.html light.
 import * as esbuild from "esbuild";
-import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -50,6 +51,9 @@ async function buildSingle() {
 <title>MAKRON — Frontend Prototype</title><meta name="theme-color" content="#F8F3E8">${fonts}<style>${css}</style></head><body><div id="root"></div>
 <script>window.MAKRON_ASSETS=${JSON.stringify(assets)}</script><script>${js.replace(/<\/script/g, "<\\/script")}</script></body></html>`;
   writeFileSync(join(root, "MAKRON.html"), html);
+  // The repository also keeps a copy at site/index.html, outside this folder, so the whole app can be opened or hosted as one page.
+  const site = join(root, "..", "site");
+  if (existsSync(site)) writeFileSync(join(site, "index.html"), html);
   return html.length;
 }
 
